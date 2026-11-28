@@ -1,4 +1,4 @@
-웹 396차 · 456d4dbc5 · 기초 문장 켬 · 상황별 단어 켬 · 11-29 00:43
-main 456d4dbc5
-build 396
+웹 397차 · f545e9d1f · 기초 문장 켬 · 상황별 단어 켬 · 11-29 03:21
+main f545e9d1f
+build 397
 NK_WORD_TOPICS=true
