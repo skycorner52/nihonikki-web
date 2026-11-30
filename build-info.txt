@@ -1,4 +1,5 @@
-웹 398차 · cbc3b7ac2 · 기초 문장 켬 · 상황별 단어 켬 · 11-29 12:47
-main cbc3b7ac2
-build 398
+웹 399차 · 389c5d5be · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 11-30 17:30
+main 389c5d5be
+build 399
 NK_WORD_TOPICS=true
+NK_GOOGLE_SOUND=true
