@@ -1,5 +1,5 @@
-웹 400차 · 68f6bd5 · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 12-02 19:41
-main 68f6bd5
-build 400
+웹 401차 · f940cf0 · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 12-02 20:23
+main f940cf0
+build 401
 NK_WORD_TOPICS=true
 NK_GOOGLE_SOUND=true
