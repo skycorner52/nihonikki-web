@@ -1,5 +1,5 @@
-웹 399차 · 389c5d5be · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 11-30 17:30
-main 389c5d5be
-build 399
+웹 400차 · 68f6bd5 · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 12-02 19:41
+main 68f6bd5
+build 400
 NK_WORD_TOPICS=true
 NK_GOOGLE_SOUND=true
