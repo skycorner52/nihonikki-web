@@ -1,4 +1,4 @@
-웹 406차 · 20e95407 · 기초 문장 켬 · 복습 줄 켬 · 12-04 04:50
-main 20e95407
-build 406
+웹 407차 · bb7e3489 · 기초 문장 켬 · 복습 줄 켬 · 12-04 05:22
+main bb7e3489
+build 407
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT 꺼짐)
