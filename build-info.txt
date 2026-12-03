@@ -1,5 +1,3 @@
-웹 402차 · b04ba0ef · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 12-04 00:11
-main b04ba0ef
-build 402
-NK_WORD_TOPICS=true
-NK_GOOGLE_SOUND=true
+웹 403차 · 37000cb6 · 기초 문장 켬 · 12-04 01:24
+main 37000cb6
+build 403
