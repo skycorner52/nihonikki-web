@@ -1,5 +1,5 @@
-웹 401차 · f940cf0 · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 12-02 20:23
-main f940cf0
-build 401
+웹 402차 · b04ba0ef · 기초 문장 켬 · 상황별 단어 켬 · 구글 소리 켬 · 12-04 00:11
+main b04ba0ef
+build 402
 NK_WORD_TOPICS=true
 NK_GOOGLE_SOUND=true
