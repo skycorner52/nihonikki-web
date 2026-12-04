@@ -1,4 +1,4 @@
-웹 413차 · a3807d2d · 기초 문장 켬 · 복습 줄 켬 · 12-04 23:31
-main a3807d2d
-build 413
+웹 414차 · 4640abfc · 기초 문장 켬 · 복습 줄 켬 · 12-05 00:22
+main 4640abfc
+build 414
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
