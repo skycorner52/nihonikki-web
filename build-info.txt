@@ -1,4 +1,4 @@
-웹 412차 · 52f7f5e9 · 기초 문장 켬 · 복습 줄 켬 · 12-04 22:19
-main 52f7f5e9
-build 412
+웹 413차 · a3807d2d · 기초 문장 켬 · 복습 줄 켬 · 12-04 23:31
+main a3807d2d
+build 413
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
