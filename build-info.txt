@@ -1,4 +1,4 @@
-웹 409차 · e96ab826 · 기초 문장 켬 · 복습 줄 켬 · 12-04 15:23
-main e96ab826
-build 409
+웹 410차 · 703afdc9 · 기초 문장 켬 · 복습 줄 켬 · 12-04 19:42
+main 703afdc9
+build 410
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT 꺼짐)
