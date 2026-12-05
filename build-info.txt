@@ -1,4 +1,4 @@
-웹 422차 · a6c37480 · 기초 문장 켬 · 복습 줄 켬 · 12-05 15:47
-main a6c37480
-build 422
+웹 423차 · 4cac5235 · 기초 문장 켬 · 복습 줄 켬 · 12-05 21:35
+main 4cac5235
+build 423
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
