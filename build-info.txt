@@ -1,4 +1,4 @@
-웹 416차 · fec467e9 · 기초 문장 켬 · 복습 줄 켬 · 12-05 10:01
-main fec467e9
-build 416
+웹 417차 · a1287ed5 · 기초 문장 켬 · 복습 줄 켬 · 12-05 10:45
+main a1287ed5
+build 417
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
