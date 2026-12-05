@@ -1,4 +1,4 @@
-웹 418차 · e87660f2 · 기초 문장 켬 · 복습 줄 켬 · 12-05 11:29
-main e87660f2
-build 418
+웹 419차 · 63e3fdd1 · 기초 문장 켬 · 복습 줄 켬 · 12-05 13:34
+main 63e3fdd1
+build 419
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
