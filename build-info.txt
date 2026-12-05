@@ -1,4 +1,4 @@
-웹 426차 · 3d3dec56 · 기초 문장 켬 · 복습 줄 켬 · 12-06 00:28
-main 3d3dec56
-build 426
+웹 427차 · c404006e · 기초 문장 켬 · 복습 줄 켬 · 12-06 01:22
+main c404006e
+build 427
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
