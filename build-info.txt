@@ -1,4 +1,4 @@
-웹 428차 · d7a0b2a3 · 기초 문장 켬 · 복습 줄 켬 · 12-06 03:23
-main d7a0b2a3
-build 428
+웹 429차 · e668dc11 · 기초 문장 켬 · 복습 줄 켬 · 12-06 10:16
+main e668dc11
+build 429
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
