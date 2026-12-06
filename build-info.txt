@@ -1,5 +1,5 @@
-웹 440차 · 2d948e29 · 기초 문장 켬 · 복습 줄 켬 · 12-06 19:15
-main 2d948e29
-build 440
+웹 441차 · da6d8eca · 기초 문장 켬 · 복습 줄 켬 · 12-06 19:59
+main da6d8eca
+build 441
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
-포함: 630a4c4d(문장 탭 듣고 만들기, 스위치 꺼짐)·d2aaf861(첫 7일 띠 뺌)
+포함: 1a0c0280(문장 학습 h-1359)·710c0411(코스 열기 course-access)·d2aaf861(첫 7일 띠 뺌)
