@@ -1,5 +1,5 @@
-웹 442차 · 8f294323 · 기초 문장 켬 · 복습 줄 켬 · 12-06 21:08
-main 8f294323
-build 442
-옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
-포함: 32e6f5a6(서버 요금 기준·Forui 언어별 글꼴·팩 시간 제한·복수형·새 언어 화면 시험)
+웹 443차 · 1013915a · 기초 문장 켬 · 복습 줄 켬 · 12-06 23:51
+main 1013915a
+build 443
+옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH·SENTENCE_TAB 꺼짐)
+포함: c8e8e24e(Plus 단어 버튼 숫자 빼기 h-1376·내 단어 칩 AND h-1378)·f9cc92fb(알림 목소리 안내 줄)·3e168b51
