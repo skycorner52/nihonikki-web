@@ -1,5 +1,5 @@
-웹 443차 · 1013915a · 기초 문장 켬 · 복습 줄 켬 · 12-06 23:51
-main 1013915a
-build 443
+웹 444차 · c61070fc · 기초 문장 켬 · 복습 줄 켬 · 12-07 00:39
+main c61070fc
+build 444
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH·SENTENCE_TAB 꺼짐)
-포함: c8e8e24e(Plus 단어 버튼 숫자 빼기 h-1376·내 단어 칩 AND h-1378)·f9cc92fb(알림 목소리 안내 줄)·3e168b51
+포함: 260d2dc2(일본어 낱말 소리 2,850개)·7d9b8d62(확장② L3 화면 글 언어별 파일)·55170d5e(h-1380)·d6b3fc82(QA-96)·c8e8e24e(h-1376·1378)
