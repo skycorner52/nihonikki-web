@@ -1,4 +1,4 @@
-웹 430차 · e48fd623 · 기초 문장 켬 · 복습 줄 켬 · 12-06 10:58
-main e48fd623
-build 430
+웹 431차 · 6210006f · 기초 문장 켬 · 복습 줄 켬 · 12-06 11:38
+main 6210006f
+build 431
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
