@@ -1,5 +1,5 @@
-웹 446차 · 985ab904 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-06 17:51
-main 985ab904 (앱 트리 = 1fdd0a24)
-build 446
+웹 447차 · 075404b8 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-06 19:51
+main 075404b8 (앱 트리 = fb8d56e8)
+build 447
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH
-포함: 3ab52523 4f44ddd0 07b184681 (확장① 1단계 팩 경로·QA-209·P-1806)
+포함: 34ff440b 7a50300f fb8d56e8 (확장② P2·문장 탭 불러오는 고리·일기 6개 동시 가져오기) cc55577b는 도구라 앱 변화 없음
