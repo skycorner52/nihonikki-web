@@ -1,5 +1,5 @@
-웹 448차 · 359a3832 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-06 21:48
-main 359a3832 (앱 트리 = 14d8fcca)
-build 448
+웹 449차 · 2d5f4567 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-06 23:20
+main 2d5f4567 (앱 트리 = ba57c5a9)
+build 449
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH
-포함: 14d8fcca (P-554 일기 학습 빈칸 회색 음영 보강)
+포함: ba57c5a9 (이모지 칩 거르기 + P-554 빈칸 음영 화면 연결)
