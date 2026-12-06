@@ -294,6 +294,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"일기를 쓰면 여기에 쌓여요",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"일기 쓰기",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"오늘은 여기까지, 내일 열려요",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"이 일기는 지금 열 수 없어요. 목록을 다시 열어 주세요",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"일기 빈칸 채우기",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"인터넷 연결이 필요해요",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"다시 해 보기",

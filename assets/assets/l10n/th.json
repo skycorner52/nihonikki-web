@@ -294,6 +294,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"เขียนไดอารี่แล้วจะสะสมไว้ที่นี่",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"เขียนไดอารี่",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"วันนี้ถึงแค่นี้ · พรุ่งนี้เปิดให้ใหม่",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"ตอนนี้เปิดไดอารี่นี้ไม่ได้ กรุณาเปิดรายการใหม่",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"เติมคำในช่องว่างจากไดอารี่",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"ต้องเชื่อมต่ออินเทอร์เน็ต",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"ลองอีกครั้ง",

@@ -296,6 +296,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"Escribe en tu diario y tus entradas aparecerán aquí",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"Nueva entrada",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"Eso es todo por hoy · Se abre mañana",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"No se puede abrir esta entrada ahora. Vuelve a abrir la lista",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"Diario: completar espacios",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"Necesitas conexión a internet.",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"Reintentar",

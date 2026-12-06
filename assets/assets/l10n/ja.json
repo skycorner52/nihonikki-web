@@ -294,6 +294,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"日記を書くと、ここにたまります",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"日記を書く",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"今日はここまで。明日開きます",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"今はこの日記を開けません。一覧を開き直してください",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"日記の空欄補充",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"インターネット接続が必要です",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"もう一度試す",

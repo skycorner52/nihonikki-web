@@ -294,6 +294,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"Hãy viết nhật ký, các bài nhật ký sẽ được tập hợp ở đây",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"Bài mới",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"Hôm nay xong rồi · Ngày mai sẽ mở tiếp",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"Hiện không mở được nhật ký này. Hãy mở lại danh sách",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"Điền chỗ trống trong nhật ký",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"Bạn cần kết nối internet.",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"Thử lại",

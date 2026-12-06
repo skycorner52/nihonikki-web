@@ -294,6 +294,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"Tulis diari dan catatan kamu akan terkumpul di sini",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"Catatan baru",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"Cukup untuk hari ini · Dibuka besok",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"Diari ini tidak bisa dibuka sekarang. Buka lagi daftarnya",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"Isian kosong dari diari",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"Kamu memerlukan koneksi internet.",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"Coba lagi",

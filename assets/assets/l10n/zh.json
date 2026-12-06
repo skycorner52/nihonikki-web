@@ -294,6 +294,7 @@
 "lib/ui/study/study_strings.dart#StudyStrings.diaryEmptyTitle":"寫下日記，你的日記就會收集在這裡",
 "lib/ui/study/study_strings.dart#StudyStrings.writeDiary":"新增日記",
 "lib/ui/study/study_strings.dart#StudyStrings.diaryDayDone":"今天就到這裡 · 明天開放",
+"lib/ui/study/study_strings.dart#StudyStrings.diaryCantOpen":"現在無法開啟這篇日記，請重新開啟清單",
 "lib/ui/study/study_strings.dart#StudyStrings.tomorrowBlank":"日記填空",
 "lib/ui/study/study_strings.dart#StudyStrings.offline":"需要連上網路。",
 "lib/ui/study/study_strings.dart#StudyStrings.offlineRetry":"再試一次",
