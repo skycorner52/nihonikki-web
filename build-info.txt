@@ -1,4 +1,4 @@
-웹 436차 · 31c7bf63 · 기초 문장 켬 · 복습 줄 켬 · 12-06 15:50
-main 31c7bf63
-build 436
+웹 437차 · 7fa1b01c · 기초 문장 켬 · 복습 줄 켬 · 12-06 16:30
+main 7fa1b01c
+build 437
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
