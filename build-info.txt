@@ -1,5 +1,5 @@
-웹 441차 · da6d8eca · 기초 문장 켬 · 복습 줄 켬 · 12-06 19:59
-main da6d8eca
-build 441
+웹 442차 · 8f294323 · 기초 문장 켬 · 복습 줄 켬 · 12-06 21:08
+main 8f294323
+build 442
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
-포함: 1a0c0280(문장 학습 h-1359)·710c0411(코스 열기 course-access)·d2aaf861(첫 7일 띠 뺌)
+포함: 32e6f5a6(서버 요금 기준·Forui 언어별 글꼴·팩 시간 제한·복수형·새 언어 화면 시험)
