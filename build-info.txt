@@ -1,4 +1,4 @@
-웹 432차 · 993f75a7 · 기초 문장 켬 · 복습 줄 켬 · 12-06 12:16
-main 993f75a7
-build 432
+웹 433차 · 36a06d25 · 기초 문장 켬 · 복습 줄 켬 · 12-06 12:56
+main 36a06d25
+build 433
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
