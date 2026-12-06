@@ -1,4 +1,4 @@
-웹 434차 · 5bba8aae · 기초 문장 켬 · 복습 줄 켬 · 12-06 13:36
-main 5bba8aae
-build 434
+웹 435차 · ccf2d27f · 기초 문장 켬 · 복습 줄 켬 · 12-06 14:14
+main ccf2d27f
+build 435
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
