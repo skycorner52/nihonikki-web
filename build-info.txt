@@ -1,4 +1,5 @@
-웹 438차 · d1efe02d · 기초 문장 켬 · 복습 줄 켬 · 12-06 17:47
-main d1efe02d
-build 438
+웹 439차 · cd0a0765 · 기초 문장 켬 · 복습 줄 켬 · 12-06 18:31
+main cd0a0765
+build 439
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH 꺼짐)
+포함: d2aaf861(h-1358 첫 7일 띠 뺌)·ce36a832(문장 탭 ⑧)
