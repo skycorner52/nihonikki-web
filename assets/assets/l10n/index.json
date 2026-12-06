@@ -11,5 +11,63 @@
   "th": 1615,
   "id": 1615,
   "ja": 1615
+ },
+ "profiles": {
+  "ko": {
+   "code": "ko",
+   "kind": "native",
+   "noSpace": false,
+   "locale": "ko",
+   "grouping": "comma"
+  },
+  "en": {
+   "code": "en",
+   "kind": "native",
+   "noSpace": false,
+   "locale": "en",
+   "grouping": "comma"
+  },
+  "ja": {
+   "code": "ja",
+   "kind": "native",
+   "noSpace": false,
+   "locale": "ja",
+   "grouping": "comma"
+  },
+  "es": {
+   "code": "es",
+   "kind": "screenOnly",
+   "noSpace": false,
+   "locale": "es",
+   "grouping": "es"
+  },
+  "zh": {
+   "code": "zh",
+   "kind": "screenOnly",
+   "noSpace": true,
+   "locale": "zh-Hant-TW",
+   "grouping": "comma"
+  },
+  "vi": {
+   "code": "vi",
+   "kind": "screenOnly",
+   "noSpace": false,
+   "locale": "vi",
+   "grouping": "dot"
+  },
+  "th": {
+   "code": "th",
+   "kind": "screenOnly",
+   "noSpace": true,
+   "locale": "th",
+   "grouping": "comma"
+  },
+  "id": {
+   "code": "id",
+   "kind": "screenOnly",
+   "noSpace": false,
+   "locale": "id",
+   "grouping": "dot"
+  }
  }
 }

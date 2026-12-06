@@ -1,5 +1,5 @@
-웹 444차 · c61070fc · 기초 문장 켬 · 복습 줄 켬 · 12-07 00:39
-main c61070fc
-build 444
+웹 445차 · 47767c22 · 기초 문장 켬 · 복습 줄 켬 · 12-07 01:33
+main 47767c22
+build 445
 옵션: PLAN_ENFORCE, BASICS_SENTENCES, MULTI_EXAMPLES, WORD_TOPICS, GOOGLE_SOUND, REVIEW_LINE (CLAUSE_SPLIT·LANG_SWITCH·SENTENCE_TAB 꺼짐)
-포함: 260d2dc2(일본어 낱말 소리 2,850개)·7d9b8d62(확장② L3 화면 글 언어별 파일)·55170d5e(h-1380)·d6b3fc82(QA-96)·c8e8e24e(h-1376·1378)
+포함: 3d95affa(QA-107 나가기 시트 알림 띠)·8bcbbbc8/018abdda(확장② P1·P3 언어 성질 표)·bdf015286(확장② l10n)·260d2dc2(소리 2,850개)
