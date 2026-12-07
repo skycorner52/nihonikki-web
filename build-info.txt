@@ -1,5 +1,5 @@
-웹 451차 · 568e61f8 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 05:07
-main 568e61f8
-build 451
+웹 452차 · 9d4734e1 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 07:55
+main 9d4734e1
+build 452
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH DIARY_VOICE
-포함: c50cabbc ea13a594 27ecc80b 7f1c0784 d649fa7f 3ff75e6d
+포함: b76e0b37 (문장 탭 일기 가져오기 8초 제한·끊김도 실패로 세기)
