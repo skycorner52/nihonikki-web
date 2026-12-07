@@ -1636,6 +1636,7 @@
 "SentenceStrings.studyButton":"Estudiar frases",
 "SentenceStrings.loadFailed":"No se pudo cargar la lista de frases.",
 "SentenceStrings.partialFailed":"No se pudieron cargar algunas entradas del diario",
+"SentenceStrings.diariesFailed":"No se pudieron cargar las frases del diario",
 "SentenceStrings.studyTitle":"Estudio de frases",
 "SentenceStrings.pickWhich":"Qué frases",
 "SentenceStrings.pickCount":"Cuántas frases",

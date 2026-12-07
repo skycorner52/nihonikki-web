@@ -1586,6 +1586,7 @@
 "SentenceStrings.studyButton":"Belajar kalimat",
 "SentenceStrings.loadFailed":"Daftar kalimat tidak bisa dimuat.",
 "SentenceStrings.partialFailed":"Sebagian diari tidak bisa dimuat",
+"SentenceStrings.diariesFailed":"Kalimat dari diari tidak bisa dimuat",
 "SentenceStrings.studyTitle":"Belajar kalimat",
 "SentenceStrings.pickWhich":"Kalimat mana",
 "SentenceStrings.pickCount":"Berapa kalimat",

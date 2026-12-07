@@ -1622,6 +1622,7 @@
 "SentenceStrings.studyButton":"Study sentences",
 "SentenceStrings.loadFailed":"Couldn't load the sentence list.",
 "SentenceStrings.partialFailed":"Some diary entries couldn't be loaded",
+"SentenceStrings.diariesFailed":"Couldn't load your diary sentences",
 "SentenceStrings.studyTitle":"Sentence study",
 "SentenceStrings.pickWhich":"Which sentences",
 "SentenceStrings.pickCount":"How many",

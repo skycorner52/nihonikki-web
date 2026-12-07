@@ -1586,6 +1586,7 @@
 "SentenceStrings.studyButton":"Học câu",
 "SentenceStrings.loadFailed":"Không tải được danh sách câu.",
 "SentenceStrings.partialFailed":"Không tải được một số nhật ký",
+"SentenceStrings.diariesFailed":"Không tải được câu trong nhật ký",
 "SentenceStrings.studyTitle":"Học câu",
 "SentenceStrings.pickWhich":"Câu nào",
 "SentenceStrings.pickCount":"Bao nhiêu câu",
