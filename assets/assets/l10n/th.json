@@ -1587,6 +1587,7 @@
 "SentenceStrings.loadFailed":"โหลดรายการประโยคไม่สำเร็จ",
 "SentenceStrings.partialFailed":"โหลดไดอารี่บางเรื่องไม่สำเร็จ",
 "SentenceStrings.diariesFailed":"โหลดประโยคจากไดอารี่ไม่สำเร็จ",
+"SentenceStrings.needOneText":"เปิดภาษาญี่ปุ่นหรือความหมายอย่างน้อยหนึ่งอย่าง",
 "SentenceStrings.studyTitle":"เรียนประโยค",
 "SentenceStrings.pickWhich":"ประโยคไหน",
 "SentenceStrings.pickCount":"กี่ประโยค",

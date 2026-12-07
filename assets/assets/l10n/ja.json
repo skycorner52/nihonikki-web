@@ -1587,6 +1587,7 @@
 "SentenceStrings.loadFailed":"文のリストを読み込めませんでした。",
 "SentenceStrings.partialFailed":"一部の日記を読み込めませんでした",
 "SentenceStrings.diariesFailed":"日記の文を読み込めませんでした",
+"SentenceStrings.needOneText":"日本語か意味のどちらかは表示してください",
 "SentenceStrings.studyTitle":"文の学習",
 "SentenceStrings.pickWhich":"どの文",
 "SentenceStrings.pickCount":"何文",

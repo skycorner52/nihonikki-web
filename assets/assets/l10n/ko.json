@@ -1587,6 +1587,7 @@
 "SentenceStrings.loadFailed":"문장 목록을 불러오지 못했어요.",
 "SentenceStrings.partialFailed":"일부 일기를 불러오지 못했어요",
 "SentenceStrings.diariesFailed":"일기 문장을 불러오지 못했어요",
+"SentenceStrings.needOneText":"일본어와 뜻 중 하나는 보여야 해요",
 "SentenceStrings.studyTitle":"문장 학습",
 "SentenceStrings.pickWhich":"어떤 문장",
 "SentenceStrings.pickCount":"몇 문장",

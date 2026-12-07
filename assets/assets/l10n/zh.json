@@ -1587,6 +1587,7 @@
 "SentenceStrings.loadFailed":"無法載入句子清單",
 "SentenceStrings.partialFailed":"有些日記無法載入",
 "SentenceStrings.diariesFailed":"無法載入日記句子",
+"SentenceStrings.needOneText":"日文和意思至少要開一個",
 "SentenceStrings.studyTitle":"句子學習",
 "SentenceStrings.pickWhich":"哪些句子",
 "SentenceStrings.pickCount":"幾句",
