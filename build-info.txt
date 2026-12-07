@@ -1,4 +1,4 @@
-웹 456차 · fdb112f1 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 19:20
+웹 456차 · fdb112f1 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 22:06
 main fdb112f1
 build 456
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH DIARY_VOICE COURSE_PICTURES
