@@ -1,5 +1,5 @@
-웹 453차 · 8578a2b3 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 09:55
-main 8578a2b3
-build 453
+웹 454차 · 162bde87 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 11:47
+main 162bde87
+build 454
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH DIARY_VOICE
-포함: 8578a2b3 (문장 탭 번역된 일기 목록 읽기 실패 안내)
+포함: 0d308ac1 (안내 상자 글이 낱말 가운데서 안 꺾이게·링크는 좁으면 아래 줄로)
