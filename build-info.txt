@@ -1,5 +1,5 @@
-웹 456차 · fdb112f1 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-07 22:06
-main fdb112f1
-build 456
+웹 457차 · 284de0ff · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-08 01:39
+main 284de0ff
+build 457
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH DIARY_VOICE COURSE_PICTURES
-포함: dc48c39d b54d8ea6 66a1ca4f 2afc8f31 07632c20 d210f26e 527b2790 101e7b61 a610b541 cf3c3192 46a474b0 e8554daa
+포함: c09ecb68 20e765d0 679da648 4a3cb3d3 284de0ff
