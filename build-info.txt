@@ -1,5 +1,5 @@
-웹 457차 · 284de0ff · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-08 01:39
-main 284de0ff
-build 457
+웹 458차 · 259a991b · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 12-08 08:48
+main 259a991b
+build 458
 켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH DIARY_VOICE COURSE_PICTURES
-포함: c09ecb68 20e765d0 679da648 4a3cb3d3 284de0ff
+포함: 62fd9cc7 5d89183c b5731de8 259a991b
