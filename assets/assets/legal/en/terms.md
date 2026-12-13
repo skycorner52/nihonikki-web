@@ -11,6 +11,7 @@
 - {App name} is an app that shows the diary you write in your own language converted into the language you are learning, and helps you learn words, grammar and characters.
 - The rights to the diary you write belong to you.
 - When you press diary conversion, word cards, AI chat, speech-to-text or sentence explanation, that text and the sound of what you said are sent to an external AI (OpenAI, US) to be processed.
+- When the AI friend's words are read aloud in AI chat, or a diary sentence is read aloud with an AI voice, that one sentence is sent to the speech company Google (US) and turned into sound (one sentence in your own language too, only if you turn on the option that also reads it aloud).
 - Text made by AI may be wrong or awkward.
 - Some features are free and there is also a paid subscription. You can delete your account at any time.
 
@@ -33,7 +34,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 2. {App name} processes your writing only as much as the service needs (saving it, converting it into the language you are learning, making word cards and showing it to you). We do not show it to others or use it for promotion without your permission.
 3. Do not write content that infringes other people's rights or breaks the law.
 
-## 5. Use of an external AI
+## 5. Use of an external AI and speech service (OpenAI, Google)
 1. To convert diaries, make word cards, run AI chat, turn speech into text and explain sentences, {App name} sends the relevant text and the sound of what you said (recorded after you press the speak button) to the external AI company OpenAI (US) for processing when you press that feature.
 2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the earlier part of the chat, and the one diary sentence you pressed `i` on with its translation. Your name, email and account number are not sent.
 3. We ask OpenAI not to store the text. The recorded sound itself is not stored on our server. How long things are kept and how to delete them are in the Privacy Policy, `3. Text and speech sent to an external AI (OpenAI)` and `7. Keeping and deleting`.
