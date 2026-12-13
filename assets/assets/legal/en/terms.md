@@ -10,7 +10,7 @@
 ## At a glance
 - {App name} is an app that shows the diary you write in your own language converted into the language you are learning, and helps you learn words, grammar and characters.
 - The rights to the diary you write belong to you.
-- When you press diary conversion, word cards, AI chat or speech-to-text, that text and the sound of what you said are sent to an external AI (OpenAI, US) to be processed.
+- When you press diary conversion, word cards, AI chat, speech-to-text or sentence explanation, that text and the sound of what you said are sent to an external AI (OpenAI, US) to be processed.
 - Text made by AI may be wrong or awkward.
 - Some features are free and there is also a paid subscription. You can delete your account at any time.
 
@@ -34,18 +34,19 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 3. Do not write content that infringes other people's rights or breaks the law.
 
 ## 5. Use of an external AI
-1. To convert diaries, make word cards, run AI chat and turn speech into text, {App name} sends the relevant text and the sound of what you said (recorded after you press the speak button) to the external AI company OpenAI (US) for processing when you press that feature.
-2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, and the earlier part of the chat. Your name, email and account number are not sent.
+1. To convert diaries, make word cards, run AI chat, turn speech into text and explain sentences, {App name} sends the relevant text and the sound of what you said (recorded after you press the speak button) to the external AI company OpenAI (US) for processing when you press that feature.
+2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the earlier part of the chat, and the one diary sentence you pressed `i` on with its translation. Your name, email and account number are not sent.
 3. We ask OpenAI not to store the text. The recorded sound itself is not stored on our server. How long things are kept and how to delete them are in the Privacy Policy, `3. Text and speech sent to an external AI (OpenAI)` and `7. Keeping and deleting`.
 4. By agreeing to these terms, you agree to the sending above. If you do not want it, you can stop using those features or delete your account.
+5. When the AI friend's words are read aloud in AI chat, or a diary sentence is read aloud with an AI voice, that one sentence is sent to the speech company Google (US) and turned into sound (one sentence in your own language too, only if you turn on the option that also reads it aloud). What is sent and kept is in the Privacy Policy, `4. Work we entrust to outside companies`.
 
 ## 6. Text made by AI
-1. Converted text, corrections, word cards and AI chat are made by AI, so they **may be wrong or awkward.** For important writing such as exams, work or official documents, check it separately before using it.
+1. Converted text, corrections, sentence explanations, word cards and AI chat are made by AI, so they **may be wrong or awkward.** For important writing such as exams, work or official documents, check it separately before using it.
 2. If you tell us about a mistake, we will try to fix it.
 3. Role-plays such as a pharmacy or a hospital are only speaking practice. When you are actually sick, talk to a pharmacist or a doctor.
 
 ## 7. Limits on use
-1. To control server costs and prevent abuse, there are limits on how many times a day you can convert into the language you are learning, make words, use AI chat and turn speech into text, on the length of a diary, and on the dates you can write a diary for (today and the past 3 days). The exact numbers are shown in the app.
+1. To control server costs and prevent abuse, there are limits on how many times a day you can convert into the language you are learning, make words, use AI chat, turn speech into text and explain sentences, on the length of a diary, and on the dates you can write a diary for (today and the past 3 days). The exact numbers are shown in the app.
 2. If you do any of the following, we may limit your use or suspend your account after telling you.
    - Using the service in large volumes with automated programs
    - Damaging the service or servers, or trying to access other users' information
@@ -55,7 +56,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 The rights to materials made by {App name}, such as word lists, example sentences, grammar explanations, original videos and designs, belong to {App name}. Other people's materials belong to them, and their sources are listed under `Open source licenses` in the app. You may use them only for your own learning.
 
 ## 9. Fees and subscription
-1. Some features are free. If you want to use the diary and AI chat more, you can choose a paid subscription. Free and paid limits are shown in the app.
+1. Some features are free, and sentence explanation is available on both plans, with a smaller daily limit on free and a larger one on paid. If you want to use the diary and AI chat more, you can choose a paid subscription. Free and paid limits are shown in the app.
 2. The price is the amount shown on the subscription screen and the store payment screen (tax included).
 3. If there is a free trial, the subscription screen first shows the trial period and the price charged after the trial. If you do not cancel before the trial ends, it changes to a paid subscription automatically and you are charged.
 4. Unless you cancel, a subscription renews automatically for the same period when it ends, and you are charged each time. There are monthly and yearly subscriptions.
