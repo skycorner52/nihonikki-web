@@ -1040,7 +1040,6 @@
 "DiaryStrings.emptyBody":"一、二文で十分です。\n書くと{lang}に翻訳します。",
 "DiaryStrings.write":"日記を書く",
 "DiaryStrings.lockedTitle":"日記を書けない日です",
-"DiaryStrings.exampleTag":"例",
 "DiaryStrings.exampleContinue":"続きを書く",
 "DiaryStrings.exampleDelete":"消す",
 "DiaryStrings.exampleSeparator":" · ",

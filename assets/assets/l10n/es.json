@@ -1082,7 +1082,6 @@
 "DiaryStrings.emptyBody":"Una o dos frases son suficientes.\nEscríbelas y las traduciremos al {lang}.",
 "DiaryStrings.write":"Nueva entrada",
 "DiaryStrings.lockedTitle":"No se puede escribir en este día",
-"DiaryStrings.exampleTag":"Ejemplo",
 "DiaryStrings.exampleContinue":"Seguir escribiendo",
 "DiaryStrings.exampleDelete":"Eliminar",
 "DiaryStrings.exampleSeparator":" · ",

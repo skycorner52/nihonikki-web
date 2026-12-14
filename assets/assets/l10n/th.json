@@ -1040,7 +1040,6 @@
 "DiaryStrings.emptyBody":"เขียนแค่หนึ่งหรือสองประโยคก็พอ\nเขียนแล้วเราจะแปลเป็น{lang}ให้",
 "DiaryStrings.write":"เขียนไดอารี่",
 "DiaryStrings.lockedTitle":"เขียนไดอารี่ของวันที่เลือกไม่ได้",
-"DiaryStrings.exampleTag":"ตัวอย่าง",
 "DiaryStrings.exampleContinue":"เขียนต่อ",
 "DiaryStrings.exampleDelete":"ลบ",
 "DiaryStrings.exampleSeparator":" · ",

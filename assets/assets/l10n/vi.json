@@ -1040,7 +1040,6 @@
 "DiaryStrings.emptyBody":"Một hoặc hai câu là đủ.\nHãy viết, chúng tôi sẽ dịch sang {lang}.",
 "DiaryStrings.write":"Bài mới",
 "DiaryStrings.lockedTitle":"Không thể viết cho ngày này",
-"DiaryStrings.exampleTag":"Ví dụ",
 "DiaryStrings.exampleContinue":"Viết tiếp",
 "DiaryStrings.exampleDelete":"Xóa",
 "DiaryStrings.exampleSeparator":" · ",

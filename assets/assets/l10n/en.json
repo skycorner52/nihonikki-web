@@ -1075,7 +1075,6 @@
 "DiaryStrings.emptyBody":"One or two sentences are enough.\nWrite it and we'll translate it to {lang}.",
 "DiaryStrings.write":"New entry",
 "DiaryStrings.lockedTitle":"Can't write for this day",
-"DiaryStrings.exampleTag":"Example",
 "DiaryStrings.exampleContinue":"Keep writing",
 "DiaryStrings.exampleDelete":"Delete",
 "DiaryStrings.exampleSeparator":" · ",

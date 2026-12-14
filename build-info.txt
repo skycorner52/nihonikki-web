@@ -1,5 +1,5 @@
-웹 467차 · 803ec434 · 기초 문장 켬 · 복습 줄 켬 · 문장 탭 켬 · 일기 구글 목소리 켬(한국어 포함) · 문장 해설 i 켬 (테스트 웹만) · 12-13 19:30
-main 803ec434
-build 467
-켠 것: PLAN_ENFORCE BASICS_SENTENCES MULTI_EXAMPLES WORD_TOPICS GOOGLE_SOUND REVIEW_LINE SENTENCE_TAB(문장 탭 켬) DIARY_VOICE DIARY_VOICE_NATIVE SENTENCE_EXPLAIN / 꺼진 것: CLAUSE_SPLIT LANG_SWITCH COURSE_PICTURES TRANSLATE_STREAM EXPLAIN_STREAM
-포함: b8aa955b d90ef5d3 97efa170 764ff8eb 7dc167ed 8a7d92d3 f5c951c4 f338db27 9f3bf33c da26adbd b2605d4d 803ec434
+웹 468차 · 967e08e4 · 기초 문장 켬 · 12-14 05:35
+main 967e08e4
+build 468
+켠 것: 요금제 한도·기초 문장·여러 예문·단어 주제·구글 소리·복습 줄·문장 탭·일기 소리(+기기)·문장 해설 / 꺼진 것: 절 나누기·언어 전환·코스 그림·번역 스트림·해설 스트림
+포함: 127d093f 2a153d11 82334c50 6e8e1e00 967e08e4
