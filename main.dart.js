@@ -152068,7 +152068,7 @@ $S:98}
 A.Ip.prototype={
 A(a){var s=null,r=A.d(A.e("AccountStrings.appInfo",s)),q=t.p,p=A.aI(A.fH(A.a([new A.uZ(A.d(A.e("AccountStrings.termsGroup",s)),s),new A.or(A.a([new A.jO(B.Fo,A.d(A.e("AccountScreenStrings.termsRow",s)),s,s,!0,!1,new A.aTq(a),s),new A.jO(B.aqa,A.d(A.e("AccountScreenStrings.privacyRow",s)),s,s,!0,!1,new A.aTr(a),s)],q),s),B.ap,new A.uZ(A.d(A.e("AccountStrings.openSourceGroup",s)),s),new A.or(A.a([new A.jO(B.de,A.d(A.e("AccountStrings.openSourceLicenses",s)),s,s,!0,!1,new A.aTs(a),s)],q),s)],q),s,s,s,B.ahE,s,s,!1),1,s),o=A.a4("AccountStrings.version",A.t(["v","1.0.0"],t.N,t.K))
 o=A.a([A.K(o,B.bUT,s,s,s,s,s,s,B.x.O(B.j,1.5),B.ae,s,s)],q)
-o.push(A.K("476",B.bSy,s,s,s,s,s,s,B.x.O(B.j,1.5),B.ae,s,s))
+o.push(A.K("477",B.bSy,s,s,s,s,s,s,B.x.O(B.j,1.5),B.ae,s,s))
 return A.eC(s,B.hu,A.cY(!0,A.a2(A.a([new A.nT(r,s,s,!0,s),p,new A.P(B.cR,A.a2(o,B.l,s,B.f,B.y),s)],q),B.l,s,B.f,B.i),B.L,!0),s,s,s)}}
 A.aTt.prototype={
 $1(a){return B.a2h},
