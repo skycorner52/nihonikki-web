@@ -1635,6 +1635,8 @@
 "SentenceStrings.tryAgain":"再試一次",
 "SentenceStrings.listenInstruction":"聽聽看，把句子排出來",
 "SentenceStrings.detailNoWords":"還沒有單字資訊",
+"SentenceStrings.previewMeaning":"正在下雨。",
+"SentenceStrings.previewSoundEn":"it iz reining",
 "ExplainStrings.title":"這個句子的解說",
 "ExplainStrings.openLabel":"查看解說",
 "ExplainStrings.loading":"正在準備解說…",

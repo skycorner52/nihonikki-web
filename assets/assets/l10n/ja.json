@@ -1635,6 +1635,8 @@
 "SentenceStrings.tryAgain":"もう一度",
 "SentenceStrings.listenInstruction":"聞いて文を作ってみましょう",
 "SentenceStrings.detailNoWords":"単語の情報はまだありません",
+"SentenceStrings.previewMeaning":"雨が降っています。",
+"SentenceStrings.previewSoundEn":"it iz reining",
 "ExplainStrings.title":"この文の解説",
 "ExplainStrings.openLabel":"解説を見る",
 "ExplainStrings.loading":"解説を作っています",

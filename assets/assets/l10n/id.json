@@ -1635,6 +1635,8 @@
 "SentenceStrings.tryAgain":"Coba lagi",
 "SentenceStrings.listenInstruction":"Dengarkan lalu susun kalimatnya",
 "SentenceStrings.detailNoWords":"Belum ada info kata",
+"SentenceStrings.previewMeaning":"Sedang hujan.",
+"SentenceStrings.previewSoundEn":"it iz reining",
 "ExplainStrings.title":"Penjelasan kalimat ini",
 "ExplainStrings.openLabel":"Lihat penjelasan",
 "ExplainStrings.loading":"Menyiapkan penjelasan…",

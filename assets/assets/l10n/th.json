@@ -1635,6 +1635,8 @@
 "SentenceStrings.tryAgain":"ลองอีกครั้ง",
 "SentenceStrings.listenInstruction":"ฟังแล้วเรียงเป็นประโยค",
 "SentenceStrings.detailNoWords":"ยังไม่มีข้อมูลคำศัพท์",
+"SentenceStrings.previewMeaning":"ฝนกำลังตก",
+"SentenceStrings.previewSoundEn":"it iz reining",
 "ExplainStrings.title":"คำอธิบายประโยคนี้",
 "ExplainStrings.openLabel":"ดูคำอธิบาย",
 "ExplainStrings.loading":"กำลังเตรียมคำอธิบาย…",

@@ -1687,6 +1687,8 @@
 "SentenceStrings.tryAgain":"Intentar de nuevo",
 "SentenceStrings.listenInstruction":"Escucha y construye la frase",
 "SentenceStrings.detailNoWords":"Aún no hay información de palabras",
+"SentenceStrings.previewMeaning":"Está lloviendo.",
+"SentenceStrings.previewSoundEn":"it iz reining",
 "ExplainStrings.title":"Explicación de esta frase",
 "ExplainStrings.openLabel":"Ver la explicación",
 "ExplainStrings.loading":"Preparando la explicación…",

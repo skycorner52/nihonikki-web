@@ -1635,6 +1635,8 @@
 "SentenceStrings.tryAgain":"Thử lại",
 "SentenceStrings.listenInstruction":"Nghe rồi ghép thành câu",
 "SentenceStrings.detailNoWords":"Chưa có thông tin từ",
+"SentenceStrings.previewMeaning":"Trời đang mưa.",
+"SentenceStrings.previewSoundEn":"it iz reining",
 "ExplainStrings.title":"Giải thích câu này",
 "ExplainStrings.openLabel":"Xem giải thích",
 "ExplainStrings.loading":"Đang soạn giải thích…",
