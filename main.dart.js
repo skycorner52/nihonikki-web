@@ -152191,7 +152191,7 @@ $S:106}
 A.Ir.prototype={
 A(a){var s=null,r=A.d(A.e("AccountStrings.appInfo",s)),q=t.p,p=A.aI(A.fI(A.a([new A.v0(A.d(A.e("AccountStrings.termsGroup",s)),s),new A.os(A.a([new A.jP(B.Fp,A.d(A.e("AccountScreenStrings.termsRow",s)),s,s,!0,!1,new A.aTv(a),s),new A.jP(B.aqd,A.d(A.e("AccountScreenStrings.privacyRow",s)),s,s,!0,!1,new A.aTw(a),s)],q),s),B.ap,new A.v0(A.d(A.e("AccountStrings.openSourceGroup",s)),s),new A.os(A.a([new A.jP(B.df,A.d(A.e("AccountStrings.openSourceLicenses",s)),s,s,!0,!1,new A.aTx(a),s)],q),s)],q),s,s,s,B.ahH,s,s,!1),1,s),o=A.a4("AccountStrings.version",A.t(["v","1.0.0"],t.N,t.K))
 o=A.a([A.K(o,B.bV_,s,s,s,s,s,s,B.x.O(B.j,1.5),B.ae,s,s)],q)
-o.push(A.K("484",B.bSE,s,s,s,s,s,s,B.x.O(B.j,1.5),B.ae,s,s))
+o.push(A.K("485",B.bSE,s,s,s,s,s,s,B.x.O(B.j,1.5),B.ae,s,s))
 return A.eC(s,B.hv,A.cZ(!0,A.a2(A.a([new A.nT(r,s,s,!0,s),p,new A.P(B.cS,A.a2(o,B.l,s,B.f,B.y),s)],q),B.l,s,B.f,B.i),B.K,!0),s,s,s)}}
 A.aTy.prototype={
 $1(a){return B.a2k},
@@ -170628,41 +170628,45 @@ case 1:return A.k(q,r)}})
 return A.l($async$$0,r)},
 $S:2}
 A.aNf.prototype={
-aH5(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1=this,a2=null,a3="PlanStrings.benefitFreePerDayCount",a4="PlanStrings.benefitFreePerDayTimes",a5=a1.a.f,a6=a5.a,a7=a5.b
-a5=a7.x
-a5=a5==null?A.d(A.e("PlanStrings.benefitWordsUnlimited",a2)):A.a4("PlanStrings.benefitWordsPerDay",A.t(["n",a5],t.N,t.K))
-s=a6.x
-s=s==null?"":A.a4(a3,A.t(["n",s],t.N,t.K))
-r=a7.r
-r=r==null?A.d(A.e("PlanStrings.benefitDiaryStudyUnlimited",a2)):A.a4("PlanStrings.benefitDiaryStudyPerDay",A.t(["n",r],t.N,t.K))
-q=a6.r
-q=q==null?"":A.a4(a3,A.t(["n",q],t.N,t.K))
-p=a7.w
-p=p==null?A.d(A.e("PlanStrings.benefitListenAllUnlimited",a2)):A.a4("PlanStrings.benefitListenAllPerDay",A.t(["n",p],t.N,t.K))
-o=a6.w
-o=o==null?"":A.a4(a4,A.t(["n",o],t.N,t.K))
-n=A.d(A.e("PlanStrings.benefitChatVoice",a2))
-m=A.d(A.e("PlanStrings.benefitFreeChatVoice",a2))
-l=t.N
-k=t.K
-j=A.a4("PlanStrings.benefitChatsPerDay",A.t(["n",a7.c],l,k))
-i=A.a4("PlanStrings.benefitFreeChats",A.t(["n",a6.c],l,k))
-h=A.a4("PlanStrings.benefitCharsPer",A.t(["n",A.ri(a7.b)],l,k))
-g=A.a4("PlanStrings.benefitFreeChars",A.t(["n",A.ri(a6.b)],l,k))
-f=A.a4("PlanStrings.benefitPastDays",A.t(["n",a7.e],l,k))
-e=a6.e
-e=e<=0?A.a4("PlanStrings.benefitFreeToday",A.t(["what",A.d(A.e("PlanStrings.todayOnly",a2))],l,k)):A.a4("PlanStrings.benefitFreeWhat",A.t(["what",A.a4("PlanStrings.lastDaysText",A.t(["n",e],l,k))],l,k))
-d=A.a4("PlanStrings.benefitRevisions",A.t(["n",a7.f],l,k))
-c=a6.f
-c=c<=0?A.d(A.e("PlanStrings.benefitFreeNone",a2)):A.a4(a4,A.t(["n",c],l,k))
-b=A.a([new A.am(a5,s),new A.am(r,q),new A.am(p,o),new A.am(n,m),new A.am(j,i),new A.am(h,g),new A.am(f,e),new A.am(d,c),new A.am(A.a4("PlanStrings.benefitTurns",A.t(["n",a7.d],l,k)),A.a4("PlanStrings.benefitFreeTurns",A.t(["n",a6.d],l,k)))],t.Wy)
-a5=a1.e
-a=a5?b:A.ds(b,0,A.eg(5,"count",t.S),t.eR).cW(0)
-a5=A.a([],t.p)
-for(s=a.length,a0=0;a0<a.length;a.length===s||(0,A.y)(a),++a0){r=a[a0]
-a5.push(new A.aA6(r.a,r.b,a2))}s=a1.e?A.d(A.e("PlanStrings.showLessBenefits",a2)):A.a4("PlanStrings.seeMoreBenefits",A.t(["n",4],l,k))
-a5.push(new A.aA8(s,a1.e,new A.c4c(a1),a2))
-return a5},
+aH5(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3=this,a4=null,a5="PlanStrings.benefitFreePerDayCount",a6="PlanStrings.benefitFreePerDayTimes",a7=a3.a.f,a8=a7.a,a9=a7.b
+a7=a9.x
+a7=a7==null?A.d(A.e("PlanStrings.benefitWordsUnlimited",a4)):A.a4("PlanStrings.benefitWordsPerDay",A.t(["n",a7],t.N,t.K))
+s=a8.x
+s=s==null?"":A.a4(a5,A.t(["n",s],t.N,t.K))
+r=a9.y
+r=r==null?A.d(A.e("PlanStrings.benefitSentencesUnlimited",a4)):A.a4("PlanStrings.benefitSentencesCount",A.t(["n",r],t.N,t.K))
+q=a8.y
+q=q==null?"":A.a4("PlanStrings.benefitFreeSentences",A.t(["n",q],t.N,t.K))
+p=a9.r
+p=p==null?A.d(A.e("PlanStrings.benefitDiaryStudyUnlimited",a4)):A.a4("PlanStrings.benefitDiaryStudyPerDay",A.t(["n",p],t.N,t.K))
+o=a8.r
+o=o==null?"":A.a4(a5,A.t(["n",o],t.N,t.K))
+n=a9.w
+n=n==null?A.d(A.e("PlanStrings.benefitListenAllUnlimited",a4)):A.a4("PlanStrings.benefitListenAllPerDay",A.t(["n",n],t.N,t.K))
+m=a8.w
+m=m==null?"":A.a4(a6,A.t(["n",m],t.N,t.K))
+l=A.d(A.e("PlanStrings.benefitChatVoice",a4))
+k=A.d(A.e("PlanStrings.benefitFreeChatVoice",a4))
+j=t.N
+i=t.K
+h=A.a4("PlanStrings.benefitChatsPerDay",A.t(["n",a9.c],j,i))
+g=A.a4("PlanStrings.benefitFreeChats",A.t(["n",a8.c],j,i))
+f=A.a4("PlanStrings.benefitCharsPer",A.t(["n",A.ri(a9.b)],j,i))
+e=A.a4("PlanStrings.benefitFreeChars",A.t(["n",A.ri(a8.b)],j,i))
+d=A.a4("PlanStrings.benefitPastDays",A.t(["n",a9.e],j,i))
+c=a8.e
+c=c<=0?A.a4("PlanStrings.benefitFreeToday",A.t(["what",A.d(A.e("PlanStrings.todayOnly",a4))],j,i)):A.a4("PlanStrings.benefitFreeWhat",A.t(["what",A.a4("PlanStrings.lastDaysText",A.t(["n",c],j,i))],j,i))
+b=A.a4("PlanStrings.benefitRevisions",A.t(["n",a9.f],j,i))
+a=a8.f
+a=a<=0?A.d(A.e("PlanStrings.benefitFreeNone",a4)):A.a4(a6,A.t(["n",a],j,i))
+a0=A.a([new A.am(a7,s),new A.am(r,q),new A.am(p,o),new A.am(n,m),new A.am(l,k),new A.am(h,g),new A.am(f,e),new A.am(d,c),new A.am(b,a),new A.am(A.a4("PlanStrings.benefitTurns",A.t(["n",a9.d],j,i)),A.a4("PlanStrings.benefitFreeTurns",A.t(["n",a8.d],j,i)))],t.Wy)
+a7=a3.e
+a1=a7?a0:A.ds(a0,0,A.eg(5,"count",t.S),t.eR).cW(0)
+a7=A.a([],t.p)
+for(s=a1.length,a2=0;a2<a1.length;a1.length===s||(0,A.y)(a1),++a2){r=a1[a2]
+a7.push(new A.aA6(r.a,r.b,a4))}s=a3.e?A.d(A.e("PlanStrings.showLessBenefits",a4)):A.a4("PlanStrings.seeMoreBenefits",A.t(["n",5],j,i))
+a7.push(new A.aA8(s,a3.e,new A.c4c(a3),a4))
+return a7},
 aq(){var s,r=this
 r.aB()
 A.bvV("subscribe")
