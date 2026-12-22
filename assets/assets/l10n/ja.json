@@ -1667,5 +1667,15 @@
 "ExplainStrings.optionHint":"i の解説のレベル",
 "ExplainStrings.building":"作成中",
 "ExplainStrings.refining":"もう一度整えています",
-"ExplainStrings.slow":"少し時間がかかっています"
+"ExplainStrings.slow":"少し時間がかかっています",
+"FirstDiaryGuideStrings.entry":"さっき選んだ例文が日記に入りました。",
+"FirstDiaryGuideStrings.speakAndExplain":"{speaker} を押すと音声が流れ、{info} を押すと文の詳しい解説が見られます。",
+"FirstDiaryGuideStrings.speakOnly":"{speaker} を押すと音声が流れます。",
+"FirstDiaryGuideStrings.keepWriting":"続きを書きたいときや、消して書き直したいときは「{button}」か「{delete}」を押してね。",
+"FirstDiaryGuideStrings.listenAll":"「{button}」を押すと今日の日記を最初から最後まで読み上げます。",
+"FirstDiaryGuideStrings.skip":"スキップ",
+"FirstDiaryGuideStrings.next":"次へ",
+"FirstDiaryGuideStrings.done":"完了",
+"FirstDiaryGuideStrings.speakerName":"スピーカー",
+"FirstDiaryGuideStrings.infoName":"解説"
 }}

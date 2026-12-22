@@ -1667,5 +1667,15 @@
 "ExplainStrings.optionHint":"ระดับของคำอธิบาย i",
 "ExplainStrings.building":"กำลังเตรียม…",
 "ExplainStrings.refining":"กำลังเกลาใหม่…",
-"ExplainStrings.slow":"ใช้เวลานานกว่าปกติเล็กน้อย"
+"ExplainStrings.slow":"ใช้เวลานานกว่าปกติเล็กน้อย",
+"FirstDiaryGuideStrings.entry":"ประโยคตัวอย่างที่คุณเลือกอยู่ในไดอารี่แล้ว",
+"FirstDiaryGuideStrings.speakAndExplain":"แตะ {speaker} เพื่อฟังเสียง และแตะ {info} เพื่อดูคำอธิบายประโยค",
+"FirstDiaryGuideStrings.speakOnly":"แตะ {speaker} เพื่อฟังเสียง",
+"FirstDiaryGuideStrings.keepWriting":"ถ้าอยากเขียนต่อ หรือลบแล้วเขียนใหม่ ให้แตะ “{button}” หรือ “{delete}”",
+"FirstDiaryGuideStrings.listenAll":"แตะ “{button}” เพื่อฟังไดอารี่วันนี้ตั้งแต่ต้นจนจบ",
+"FirstDiaryGuideStrings.skip":"ข้าม",
+"FirstDiaryGuideStrings.next":"ถัดไป",
+"FirstDiaryGuideStrings.done":"เสร็จ",
+"FirstDiaryGuideStrings.speakerName":"ลำโพง",
+"FirstDiaryGuideStrings.infoName":"ข้อมูล"
 }}

@@ -1705,5 +1705,15 @@
 "ExplainStrings.optionHint":"Level used for the i explanations",
 "ExplainStrings.building":"Preparing…",
 "ExplainStrings.refining":"Polishing it again…",
-"ExplainStrings.slow":"This is taking a little longer."
+"ExplainStrings.slow":"This is taking a little longer.",
+"FirstDiaryGuideStrings.entry":"The example sentences you picked are now in your diary.",
+"FirstDiaryGuideStrings.speakAndExplain":"Tap {speaker} to hear it, and tap {info} for a detailed explanation of the sentence.",
+"FirstDiaryGuideStrings.speakOnly":"Tap {speaker} to hear it.",
+"FirstDiaryGuideStrings.keepWriting":"To add more, or to delete it and write again, tap “{button}” or “{delete}”.",
+"FirstDiaryGuideStrings.listenAll":"Tap “{button}” to hear today’s diary from start to finish.",
+"FirstDiaryGuideStrings.skip":"Skip",
+"FirstDiaryGuideStrings.next":"Next",
+"FirstDiaryGuideStrings.done":"Done",
+"FirstDiaryGuideStrings.speakerName":"the speaker",
+"FirstDiaryGuideStrings.infoName":"info"
 }}

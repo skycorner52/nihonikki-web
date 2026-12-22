@@ -1667,5 +1667,15 @@
 "ExplainStrings.optionHint":"i 해설을 이 수준으로 보여줘요",
 "ExplainStrings.building":"만드는 중",
 "ExplainStrings.refining":"다시 다듬는 중이에요",
-"ExplainStrings.slow":"조금 걸리고 있어요"
+"ExplainStrings.slow":"조금 걸리고 있어요",
+"FirstDiaryGuideStrings.entry":"방금 고른 예시 문장이 일기 내용으로 들어갔어요.",
+"FirstDiaryGuideStrings.speakAndExplain":"{speaker} 버튼을 누르면 음성이 재생되고, {info} 버튼을 누르면 문장 상세 풀이를 해줘요",
+"FirstDiaryGuideStrings.speakOnly":"{speaker} 버튼을 누르면 음성이 재생돼요",
+"FirstDiaryGuideStrings.keepWriting":"더 이어 쓰고 싶거나 지우고 다시 쓰고 싶으면, ‘{button}’ 또는 ‘{delete}’를 눌러요.",
+"FirstDiaryGuideStrings.listenAll":"‘{button}’를 누르면 오늘 일기를 처음부터 끝까지 읽어 줘요.",
+"FirstDiaryGuideStrings.skip":"건너뛰기",
+"FirstDiaryGuideStrings.next":"다음",
+"FirstDiaryGuideStrings.done":"끝",
+"FirstDiaryGuideStrings.speakerName":"소리",
+"FirstDiaryGuideStrings.infoName":"해설"
 }}

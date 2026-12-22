@@ -1667,5 +1667,15 @@
 "ExplainStrings.optionHint":"Tingkat untuk penjelasan i",
 "ExplainStrings.building":"Menyiapkan…",
 "ExplainStrings.refining":"Merapikan lagi…",
-"ExplainStrings.slow":"Butuh waktu sedikit lebih lama."
+"ExplainStrings.slow":"Butuh waktu sedikit lebih lama.",
+"FirstDiaryGuideStrings.entry":"Kalimat contoh yang kamu pilih sudah masuk ke buku harianmu.",
+"FirstDiaryGuideStrings.speakAndExplain":"Ketuk {speaker} untuk mendengar, ketuk {info} untuk penjelasan lengkap kalimat.",
+"FirstDiaryGuideStrings.speakOnly":"Ketuk {speaker} untuk mendengar.",
+"FirstDiaryGuideStrings.keepWriting":"Mau menulis lagi, atau menghapus dan menulis ulang? Ketuk “{button}” atau “{delete}”.",
+"FirstDiaryGuideStrings.listenAll":"Ketuk “{button}” untuk mendengar buku harian hari ini dari awal sampai akhir.",
+"FirstDiaryGuideStrings.skip":"Lewati",
+"FirstDiaryGuideStrings.next":"Lanjut",
+"FirstDiaryGuideStrings.done":"Selesai",
+"FirstDiaryGuideStrings.speakerName":"speaker",
+"FirstDiaryGuideStrings.infoName":"informasi"
 }}

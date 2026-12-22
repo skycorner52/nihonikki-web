@@ -1667,5 +1667,15 @@
 "ExplainStrings.optionHint":"i 解說的顯示程度",
 "ExplainStrings.building":"準備中…",
 "ExplainStrings.refining":"正在重新修整…",
-"ExplainStrings.slow":"需要多一點時間。"
+"ExplainStrings.slow":"需要多一點時間。",
+"FirstDiaryGuideStrings.entry":"你剛才選的例句已經寫進日記了。",
+"FirstDiaryGuideStrings.speakAndExplain":"按 {speaker} 可以聽語音，按 {info} 可以看句子詳解。",
+"FirstDiaryGuideStrings.speakOnly":"按 {speaker} 可以聽語音。",
+"FirstDiaryGuideStrings.keepWriting":"想繼續寫，或刪掉重寫，請按「{button}」或「{delete}」。",
+"FirstDiaryGuideStrings.listenAll":"按「{button}」可以從頭到尾聽今天的日記。",
+"FirstDiaryGuideStrings.skip":"略過",
+"FirstDiaryGuideStrings.next":"下一步",
+"FirstDiaryGuideStrings.done":"完成",
+"FirstDiaryGuideStrings.speakerName":"喇叭",
+"FirstDiaryGuideStrings.infoName":"說明"
 }}

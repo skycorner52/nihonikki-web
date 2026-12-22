@@ -1719,5 +1719,15 @@
 "ExplainStrings.optionHint":"Nivel de las explicaciones i",
 "ExplainStrings.building":"Preparando…",
 "ExplainStrings.refining":"Puliéndola de nuevo…",
-"ExplainStrings.slow":"Está tardando un poco."
+"ExplainStrings.slow":"Está tardando un poco.",
+"FirstDiaryGuideStrings.entry":"Las frases de ejemplo que elegiste ya están en tu diario.",
+"FirstDiaryGuideStrings.speakAndExplain":"Toca {speaker} para escucharla y {info} para ver una explicación detallada de la frase.",
+"FirstDiaryGuideStrings.speakOnly":"Toca {speaker} para escucharla.",
+"FirstDiaryGuideStrings.keepWriting":"Para escribir más, o borrarlo y volver a escribir, toca «{button}» o «{delete}».",
+"FirstDiaryGuideStrings.listenAll":"Toca «{button}» para escuchar el diario de hoy de principio a fin.",
+"FirstDiaryGuideStrings.skip":"Omitir",
+"FirstDiaryGuideStrings.next":"Siguiente",
+"FirstDiaryGuideStrings.done":"Listo",
+"FirstDiaryGuideStrings.speakerName":"el altavoz",
+"FirstDiaryGuideStrings.infoName":"información"
 }}

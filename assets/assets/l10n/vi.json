@@ -1667,5 +1667,15 @@
 "ExplainStrings.optionHint":"Mức cho phần giải thích i",
 "ExplainStrings.building":"Đang soạn…",
 "ExplainStrings.refining":"Đang chỉnh lại…",
-"ExplainStrings.slow":"Đang mất thêm chút thời gian."
+"ExplainStrings.slow":"Đang mất thêm chút thời gian.",
+"FirstDiaryGuideStrings.entry":"Những câu ví dụ bạn vừa chọn đã được đưa vào nhật ký.",
+"FirstDiaryGuideStrings.speakAndExplain":"Nhấn {speaker} để nghe, nhấn {info} để xem giải thích chi tiết câu.",
+"FirstDiaryGuideStrings.speakOnly":"Nhấn {speaker} để nghe.",
+"FirstDiaryGuideStrings.keepWriting":"Muốn viết thêm, hoặc xóa đi viết lại, hãy nhấn “{button}” hoặc “{delete}”.",
+"FirstDiaryGuideStrings.listenAll":"Nhấn “{button}” để nghe toàn bộ nhật ký hôm nay.",
+"FirstDiaryGuideStrings.skip":"Bỏ qua",
+"FirstDiaryGuideStrings.next":"Tiếp",
+"FirstDiaryGuideStrings.done":"Xong",
+"FirstDiaryGuideStrings.speakerName":"loa",
+"FirstDiaryGuideStrings.infoName":"thông tin"
 }}
