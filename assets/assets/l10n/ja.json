@@ -1432,6 +1432,7 @@
 "SignInStrings.errServerUnreachable":"サーバーに接続できませんでした。",
 "SignInStrings.accountDeletedTitle":"アカウントを削除しました",
 "SignInStrings.accountDeletedDetail":"これまでご利用いただき、ありがとうございました。",
+"SignInStrings.accountDeletedAppleDetail":"iPhoneの設定の「Appleでサインイン」で、このアプリを削除してください。",
 "SignInStrings.otherMethodsWait":"少しお待ちください。",
 "SignInStrings.otherMethodsTry":"今は{methods}でログインしてください。",
 "SignInStrings.needEmailPassword":"メールアドレスと8文字以上のパスワードを入力してください。",

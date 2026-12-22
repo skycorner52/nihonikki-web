@@ -1432,6 +1432,7 @@
 "SignInStrings.errServerUnreachable":"無法連上伺服器。",
 "SignInStrings.accountDeletedTitle":"你的帳號已刪除",
 "SignInStrings.accountDeletedDetail":"謝謝你一路相伴。",
+"SignInStrings.accountDeletedAppleDetail":"請到 iPhone 設定的「使用 Apple 登入」中移除此 App。",
 "SignInStrings.otherMethodsWait":"請稍候",
 "SignInStrings.otherMethodsTry":"目前請先用{methods}登入。",
 "SignInStrings.needEmailPassword":"請輸入電子郵件，以及至少 8 個字元的密碼。",

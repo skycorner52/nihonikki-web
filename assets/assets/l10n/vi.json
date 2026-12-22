@@ -1432,6 +1432,7 @@
 "SignInStrings.errServerUnreachable":"Không kết nối được với máy chủ.",
 "SignInStrings.accountDeletedTitle":"Tài khoản của bạn đã được xóa",
 "SignInStrings.accountDeletedDetail":"Cảm ơn bạn đã đồng hành cùng chúng tôi.",
+"SignInStrings.accountDeletedAppleDetail":"Trong Cài đặt iPhone, mở Đăng nhập bằng Apple rồi xóa ứng dụng này.",
 "SignInStrings.otherMethodsWait":"Xin chờ một chút",
 "SignInStrings.otherMethodsTry":"Hiện tại, hãy đăng nhập bằng {methods}.",
 "SignInStrings.needEmailPassword":"Hãy nhập email và mật khẩu có ít nhất 8 ký tự.",

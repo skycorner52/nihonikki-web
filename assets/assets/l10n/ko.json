@@ -1432,6 +1432,7 @@
 "SignInStrings.errServerUnreachable":"서버에 연결하지 못했어요.",
 "SignInStrings.accountDeletedTitle":"계정을 삭제했어요",
 "SignInStrings.accountDeletedDetail":"그동안 함께해 주셔서 고마워요.",
+"SignInStrings.accountDeletedAppleDetail":"아이폰 설정의 ‘Apple로 로그인’에서 이 앱을 직접 지워 주세요.",
 "SignInStrings.otherMethodsWait":"조금만 기다려 주세요.",
 "SignInStrings.otherMethodsTry":"지금은 {methods} 들어와 주세요.",
 "SignInStrings.needEmailPassword":"이메일과 8자 이상의 비밀번호를 입력해 주세요.",

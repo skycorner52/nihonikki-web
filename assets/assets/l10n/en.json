@@ -1468,6 +1468,7 @@
 "SignInStrings.errServerUnreachable":"Couldn't connect to the server.",
 "SignInStrings.accountDeletedTitle":"Your account has been deleted",
 "SignInStrings.accountDeletedDetail":"Thanks for being with us.",
+"SignInStrings.accountDeletedAppleDetail":"In iPhone Settings, open Sign in with Apple and remove this app.",
 "SignInStrings.otherMethodsWait":"Just a moment",
 "SignInStrings.otherMethodsTry":"For now, sign in with {methods}.",
 "SignInStrings.needEmailPassword":"Enter your email and a password with at least 8 characters.",

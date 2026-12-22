@@ -1432,6 +1432,7 @@
 "SignInStrings.errServerUnreachable":"Tidak dapat terhubung ke server.",
 "SignInStrings.accountDeletedTitle":"Akun kamu telah dihapus",
 "SignInStrings.accountDeletedDetail":"Terima kasih telah bersama kami.",
+"SignInStrings.accountDeletedAppleDetail":"Di Pengaturan iPhone, buka Masuk dengan Apple lalu hapus aplikasi ini.",
 "SignInStrings.otherMethodsWait":"Mohon tunggu sebentar",
 "SignInStrings.otherMethodsTry":"Untuk saat ini, masuklah dengan {methods}.",
 "SignInStrings.needEmailPassword":"Masukkan email kamu dan kata sandi minimal 8 karakter.",

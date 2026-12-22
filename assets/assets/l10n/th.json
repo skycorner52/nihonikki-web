@@ -1432,6 +1432,7 @@
 "SignInStrings.errServerUnreachable":"เชื่อมต่อเซิร์ฟเวอร์ไม่ได้",
 "SignInStrings.accountDeletedTitle":"บัญชีของคุณถูกลบแล้ว",
 "SignInStrings.accountDeletedDetail":"ขอบคุณที่อยู่กับเรา",
+"SignInStrings.accountDeletedAppleDetail":"ไปที่การตั้งค่า iPhone เปิด ลงชื่อเข้าด้วย Apple แล้วลบแอปนี้ออก",
 "SignInStrings.otherMethodsWait":"รอสักครู่",
 "SignInStrings.otherMethodsTry":"ตอนนี้ให้เข้าสู่ระบบด้วย {methods}",
 "SignInStrings.needEmailPassword":"กรอกอีเมลและรหัสผ่านอย่างน้อย 8 ตัวอักษร",
