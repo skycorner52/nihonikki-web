@@ -584,6 +584,7 @@
 "VocabularyStrings.partsTitle":"Word by word",
 "VocabularyStrings.mineDiary":"From my diary",
 "VocabularyStrings.similarSoundChip":"Similar sounds",
+"VocabularyStrings.popularWords":"Top {count} words",
 "VocabularyStrings.mineKnown":"Known",
 "VocabularyStrings.mineUnknown":"Unknown",
 "VocabularyStrings.closeFilter":"Close filter",

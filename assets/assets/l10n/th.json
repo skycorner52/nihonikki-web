@@ -561,6 +561,7 @@
 "VocabularyStrings.partsTitle":"แยกอธิบายทีละคำ",
 "VocabularyStrings.mineDiary":"จากไดอารี่ของฉัน",
 "VocabularyStrings.similarSoundChip":"เสียงคล้ายกัน",
+"VocabularyStrings.popularWords":"คำที่ใช้บ่อย {count}",
 "VocabularyStrings.mineKnown":"รู้แล้ว",
 "VocabularyStrings.mineUnknown":"ยังไม่รู้",
 "VocabularyStrings.closeFilter":"ปิดตัวกรอง",

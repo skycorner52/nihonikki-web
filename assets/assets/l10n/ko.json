@@ -561,6 +561,7 @@
 "VocabularyStrings.partsTitle":"낱말별 풀이",
 "VocabularyStrings.mineDiary":"일기에 나온 단어",
 "VocabularyStrings.similarSoundChip":"닮은 발음",
+"VocabularyStrings.popularWords":"자주 쓰는 단어 {count}",
 "VocabularyStrings.mineKnown":"아는 단어",
 "VocabularyStrings.mineUnknown":"모르는 단어",
 "VocabularyStrings.closeFilter":"필터 닫기",

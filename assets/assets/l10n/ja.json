@@ -561,6 +561,7 @@
 "VocabularyStrings.partsTitle":"言葉ごとの解説",
 "VocabularyStrings.mineDiary":"日記に出てきた単語",
 "VocabularyStrings.similarSoundChip":"似た発音",
+"VocabularyStrings.popularWords":"よく使う単語 {count}",
 "VocabularyStrings.mineKnown":"知っている単語",
 "VocabularyStrings.mineUnknown":"知らない単語",
 "VocabularyStrings.closeFilter":"フィルターを閉じる",
