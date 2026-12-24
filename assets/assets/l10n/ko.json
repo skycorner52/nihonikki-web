@@ -1633,7 +1633,7 @@
 "SentenceStrings.keepOneOn":"하나는 켜 두세요",
 "SentenceStrings.showCount":"문장 {count}개 보기",
 "SentenceStrings.unknownSaved":"‘모르겠어요’ 칩에 담았어요 · 내일 다시 나와요",
-"SentenceStrings.finishLine":"{total}문장 끝! · 알고 있어요 {known} · 칩으로 만듦 {built}",
+"SentenceStrings.finishLine":"{total}문장 끝! · 맞힘 {known} · 완성함 {built}",
 "SentenceStrings.finishPlain":"{total}문장 끝!",
 "SentenceStrings.moreRound":"{count}문장 더 하기",
 "SentenceStrings.empty":"아직 모인 문장이 없어요",
