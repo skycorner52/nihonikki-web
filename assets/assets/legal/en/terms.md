@@ -1,4 +1,4 @@
-> **DRAFT — NOT YET REVIEWED BY A LEGAL EXPERT (this box is not shown in the app).** English version of the Korean terms of service (`assets/legal/terms.md`), updated 12-06 to match the Korean revision of the same day. It is shown to users whose app language is English (and, until decided otherwise, the other non-Korean screen languages). The Korean version is the original; if the two differ, the Korean text is the reference. Before release (or before the friend test, as the owner decides), a legal expert must check this text.
+> **DRAFT — NOT YET REVIEWED BY A LEGAL EXPERT (this box is not shown in the app).** English version of the Korean terms of service (`assets/legal/terms.md`), updated 12-25 to match the Korean revision of the same day. It is shown to users whose app language is not Korean. The Korean version is the original; if the two differ, the Korean text is the reference. Before release (or before the friend test, as the owner decides), a legal expert must check this text.
 
 # Terms of Service (text shown inside the app)
 
@@ -7,13 +7,15 @@
 > - `{App name}` and `{Effective date}` are filled in by the app. Not legal advice. No real name, home address or personal phone number of the owner. The seller name is the placeholder `[Seller name]` (question 24 is still open).
 > - Under Korea's Act on the Regulation of Terms and Conditions, we did not write that {App name} is not liable even for its own intent or gross negligence (it would have no effect).
 
+{App name} is currently offered in Korea.
+
 ## At a glance
 - {App name} is an app that shows the diary you write in your own language converted into the language you are learning, and helps you learn words, grammar and characters.
 - The rights to the diary you write belong to you.
-- When you press diary conversion, word cards, AI chat, speech-to-text or sentence explanation, that text and the sound of what you said are sent to an external AI (OpenAI, US) to be processed.
-- When the AI friend's words are read aloud in AI chat, or a diary sentence is read aloud with an AI voice, that one sentence is sent to the speech company Google (US) and turned into sound (one sentence in your own language too, only if you turn on the option that also reads it aloud).
-- Text made by AI may be wrong or awkward.
-- Some features are free and there is also a paid subscription. You can delete your account at any time.
+- When you convert a diary, that text goes to an external AI (OpenAI, US), and word cards are then made automatically. AI chat, speech-to-text and sentence explanations send text when you use them.
+- When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound (the AI friend's voice only with a paid subscription).
+- Text made by AI may be wrong or awkward. Always check it again for important writing.
+- Some features are free and there is also a paid subscription. You can cancel a subscription in the store and delete your account in the app at any time.
 
 ## 1. About these terms
 These terms set out the rights, duties and responsibilities of {App name} and users when you use the app and related services provided by the {App name} operations team ([Seller name], "{App name}"). They take effect when you agree at sign-up.
@@ -24,30 +26,30 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 3. AI chat practice, learning videos, and other learning features that {App name} provides
 
 ## 3. Signing up and your account
-1. If you are 14 or older, you can sign up with a login method shown in the app (Google, Kakao, Apple and so on).
+1. If you are 14 or older, you can sign up with a login method shown on the app's login screen (currently Google and Kakao).
 2. You may not lend or sell your account to anyone else.
 3. If you find out that your account has been used by someone else, tell us right away.
 4. Personal information is handled according to the separately published Privacy Policy.
 
 ## 4. Your diary and your writing
 1. The rights to the diary you write and to the text converted into the language you are learning belong to you.
-2. {App name} processes your writing only as much as the service needs (saving it, converting it into the language you are learning, making word cards and showing it to you). We do not show it to others or use it for promotion without your permission.
+2. {App name} processes your writing only as much as the service needs (saving it, converting it into the language you are learning, making word cards, explaining sentences, reading aloud and showing it to you). We do not show it to others or use it for promotion without your permission.
 3. Do not write content that infringes other people's rights or breaks the law.
 
-## 5. Use of an external AI and speech service (OpenAI, Google)
-1. To convert diaries, make word cards, run AI chat, turn speech into text and explain sentences, {App name} sends the relevant text and the sound of what you said (recorded after you press the speak button) to the external AI company OpenAI (US) for processing when you press that feature.
-2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the earlier part of the chat, and the one diary sentence you pressed `i` on with its translation. Your name, email and account number are not sent.
-3. We ask OpenAI not to store the text. The recorded sound itself is not stored on our server. How long things are kept and how to delete them are in the Privacy Policy, `3. Text and speech sent to an external AI (OpenAI)` and `7. Keeping and deleting`.
-4. By agreeing to these terms, you agree to the sending above. If you do not want it, you can stop using those features or delete your account.
-5. When the AI friend's words are read aloud in AI chat, or a diary sentence is read aloud with an AI voice, that one sentence is sent to the speech company Google (US) and turned into sound (one sentence in your own language too, only if you turn on the option that also reads it aloud). What is sent and kept is in the Privacy Policy, `4. Work we entrust to outside companies`.
+## 5. Use of outside companies (AI and voice)
+1. When you convert a diary, use AI chat, turn speech into text or get a sentence explanation, and when word cards are made after you convert a diary, {App name} sends the relevant text and the sound of what you said (recorded after you press the speak button) to the external AI company OpenAI (US) for processing. Word cards are made automatically after you convert a diary, without a separate tap.
+2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the diary sentences used to make word cards, the earlier part of the chat, the one diary sentence you pressed `i` on with its translation, and the diary text and its translation when you start a chat from a diary. Your name, email and account number are not sent.
+3. We ask OpenAI not to store the text. The recorded sound itself is not stored on our server. How long things are kept and how to delete them are in sections 3 and 7 of the Privacy Policy.
+4. When you agree to these terms and sign up, you use these features knowing about the sending above. If you do not want it, you can stop using those features or delete your account. Details for each company that receives information abroad are in section 4 of the Privacy Policy.
+5. When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound (the AI friend's voice only with a paid subscription; one sentence in your own language too, only if the option to read it too is on). What is sent and kept is in section 4 of the Privacy Policy.
 
 ## 6. Text made by AI
 1. Converted text, corrections, sentence explanations, word cards and AI chat are made by AI, so they **may be wrong or awkward.** For important writing such as exams, work or official documents, check it separately before using it.
-2. If you tell us about a mistake, we will try to fix it.
+2. If you tell us about a mistake, we will try to fix it (the app's "AI result looks wrong" report).
 3. Role-plays such as a pharmacy or a hospital are only speaking practice. When you are actually sick, talk to a pharmacist or a doctor.
 
 ## 7. Limits on use
-1. To control server costs and prevent abuse, there are limits on how many times a day you can convert into the language you are learning, make words, use AI chat, turn speech into text and explain sentences, on the length of a diary, and on the dates you can write a diary for (today and the past 3 days). The exact numbers are shown in the app.
+1. To control server costs and prevent abuse, there are limits on how many times a day you can convert into the language you are learning, make words, use AI chat, turn speech into text, explain sentences and use the AI voice, on the length of a diary, and on the dates you can write a diary for (today and the past 3 days). The exact numbers are shown in the app.
 2. If you do any of the following, we may limit your use or suspend your account after telling you.
    - Using the service in large volumes with automated programs
    - Damaging the service or servers, or trying to access other users' information
@@ -73,7 +75,7 @@ The rights to materials made by {App name}, such as word lists, example sentence
 3. If we have to end the service completely, we tell you 30 days in advance.
 
 ## 11. Deleting your account
-You can leave at any time at `My account › Delete account`. If you cannot use the app, send a request from the email you signed up with to nihonikki.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored.
+You can leave at any time at `My account › Delete account`. If you cannot use the app, send a request from the email you signed up with to nihonikki.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored. Copies in server backups disappear within 7 days, and payment records that must be kept by law remain so that no one can tell whose they are (Privacy Policy section 7).
 
 ## 12. Liability
 1. If {App name} causes you harm through intent or negligence, it is responsible as the law provides.
@@ -94,5 +96,5 @@ Effective date: {Effective date}
 ---
 ## Places to change when turned on (operations note, not shown in the app)
 1. Follow the Korean original's list (`assets/legal/terms.md`, "켜질 때 고칠 곳").
-2. **12-06**: rewritten from the Korean version of 12-06 (AI sending notice in "At a glance" and section 5; "Korean diary into Japanese" → "your own language into the language you are learning").
+2. **12-25**: updated from the Korean version of 12-25 (word cards automatic, diary chat, Google voice scope, no separate AI consent screen, offered in Korea).
 3. **Expert check**: the whole text, especially governing law and courts (section 14), liability (section 12) and consent to sending abroad (section 5) for users outside Korea. Not legal advice.
