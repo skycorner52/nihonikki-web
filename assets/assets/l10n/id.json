@@ -38,7 +38,7 @@
 "PrivacyStrings.analyticsLabel":"Kirim data penggunaan",
 "PrivacyStrings.analyticsNote":"Hanya data fitur, bukan diari kamu.",
 "PrivacyStrings.analyticsOffNote":"Jika dimatikan, tidak ada data yang dikirim mulai sekarang.",
-"PrivacyStrings.crashReportsLabel":"Kirim laporan error",
+"PrivacyStrings.crashReportsLabel":"Kirim laporan kesalahan",
 "AccountContactStrings.contactLabel":"Laporkan masalah / Sarankan ide",
 "AccountContactStrings.contactRetryHint":"Silakan coba lagi sebentar lagi. Jika masih belum berhasil, beri tahu kami melalui \"Laporkan masalah / Sarankan ide\".",
 "TraceStrings.stepName":"Tulis ulang satu baris diari saya",

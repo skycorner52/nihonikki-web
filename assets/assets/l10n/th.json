@@ -1695,7 +1695,7 @@
 "ExplainStrings.correctSentence":"ประโยคที่ถูกต้องคือ {sentence}",
 "ExplainStrings.whyChange":"ทำไม {from} จึงเปลี่ยนเป็น {to}",
 "ExplainStrings.whyChangeBody":"ก่อน {before} {from} จะเปลี่ยนเป็น {to}",
-"ExplainStrings.allForms":"รูปทั้งหมด",
+"ExplainStrings.allForms":"เปลี่ยนรูปแบบทั้งหมด",
 "ExplainStrings.desuMeaning":"คำลงท้ายสุภาพ",
 "FirstDiaryGuideStrings.entry":"ประโยคตัวอย่างที่คุณเลือกอยู่ในไดอารี่แล้ว",
 "FirstDiaryGuideStrings.speakAndExplain":"แตะ {speaker} เพื่อฟังเสียง และแตะ {info} เพื่อดูคำอธิบายประโยค",

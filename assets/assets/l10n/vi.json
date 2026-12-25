@@ -1695,7 +1695,7 @@
 "ExplainStrings.correctSentence":"Câu đúng là {sentence}.",
 "ExplainStrings.whyChange":"Vì sao {from} đổi thành {to}?",
 "ExplainStrings.whyChangeBody":"Trước {before}, {from} đổi thành {to}.",
-"ExplainStrings.allForms":"Tất cả dạng",
+"ExplainStrings.allForms":"Đổi dạng (tất cả)",
 "ExplainStrings.desuMeaning":"đuôi lịch sự",
 "FirstDiaryGuideStrings.entry":"Những câu ví dụ bạn vừa chọn đã được đưa vào nhật ký.",
 "FirstDiaryGuideStrings.speakAndExplain":"Nhấn {speaker} để nghe, nhấn {info} để xem giải thích chi tiết câu.",

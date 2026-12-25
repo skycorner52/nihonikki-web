@@ -1695,7 +1695,7 @@
 "ExplainStrings.correctSentence":"正確的句子是{sentence}。",
 "ExplainStrings.whyChange":"為什麼{from}會變成{to}？",
 "ExplainStrings.whyChangeBody":"在{before}前面，{from}會變成{to}。",
-"ExplainStrings.allForms":"全部變化",
+"ExplainStrings.allForms":"變換形式（全部）",
 "ExplainStrings.desuMeaning":"禮貌語尾",
 "FirstDiaryGuideStrings.entry":"你剛才選的例句已經寫進日記了。",
 "FirstDiaryGuideStrings.speakAndExplain":"按 {speaker} 可以聽語音，按 {info} 可以看句子詳解。",
