@@ -1613,6 +1613,7 @@
 "ContactStrings.openLimitDetail":"Podrás enviar de nuevo cuando te respondamos",
 "ContactStrings.failedTitle":"No se pudo enviar",
 "ContactStrings.failedDetail":"Revisa tu conexión e inténtalo de nuevo.",
+"ContactStrings.serverFailedDetail":"Inténtalo de nuevo en un momento.",
 "ContactStrings.doneTitle":"Enviado",
 "ContactStrings.doneDetail":"Te responderemos por correo",
 "ContactStrings.doneDetailNoReply":"Gracias por avisarnos",

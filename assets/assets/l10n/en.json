@@ -1597,6 +1597,7 @@
 "ContactStrings.openLimitDetail":"You can send again once we've replied",
 "ContactStrings.failedTitle":"Couldn't send",
 "ContactStrings.failedDetail":"Check your connection and try again.",
+"ContactStrings.serverFailedDetail":"Try again in a moment.",
 "ContactStrings.doneTitle":"Sent",
 "ContactStrings.doneDetail":"We'll reply by email",
 "ContactStrings.doneDetailNoReply":"Thanks for letting us know",

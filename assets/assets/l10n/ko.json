@@ -1561,6 +1561,7 @@
 "ContactStrings.openLimitDetail":"답을 드린 뒤에 다시 보낼 수 있어요",
 "ContactStrings.failedTitle":"보내지 못했어요",
 "ContactStrings.failedDetail":"연결을 확인하고 다시 눌러 주세요.",
+"ContactStrings.serverFailedDetail":"잠시 뒤에 다시 해 주세요.",
 "ContactStrings.doneTitle":"보냈어요",
 "ContactStrings.doneDetail":"답장은 메일로 드려요",
 "ContactStrings.doneDetailNoReply":"소중한 이야기 고마워요",

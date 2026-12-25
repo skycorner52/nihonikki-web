@@ -1561,6 +1561,7 @@
 "ContactStrings.openLimitDetail":"Kamu dapat mengirim lagi setelah kami membalas",
 "ContactStrings.failedTitle":"Tidak dapat mengirim",
 "ContactStrings.failedDetail":"Periksa koneksi kamu dan coba lagi.",
+"ContactStrings.serverFailedDetail":"Coba lagi sebentar lagi.",
 "ContactStrings.doneTitle":"Terkirim",
 "ContactStrings.doneDetail":"Kami akan membalas lewat email",
 "ContactStrings.doneDetailNoReply":"Terima kasih telah memberi tahu kami",

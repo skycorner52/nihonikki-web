@@ -1561,6 +1561,7 @@
 "ContactStrings.openLimitDetail":"Bạn có thể gửi lại sau khi chúng tôi phản hồi",
 "ContactStrings.failedTitle":"Không gửi được",
 "ContactStrings.failedDetail":"Hãy kiểm tra kết nối và thử lại.",
+"ContactStrings.serverFailedDetail":"Hãy thử lại sau giây lát.",
 "ContactStrings.doneTitle":"Đã gửi",
 "ContactStrings.doneDetail":"Chúng tôi sẽ phản hồi qua email",
 "ContactStrings.doneDetailNoReply":"Cảm ơn bạn đã cho chúng tôi biết",

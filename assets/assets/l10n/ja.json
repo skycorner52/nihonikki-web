@@ -1561,6 +1561,7 @@
 "ContactStrings.openLimitDetail":"返信後に、また送れます",
 "ContactStrings.failedTitle":"送信できませんでした",
 "ContactStrings.failedDetail":"接続を確認して、もう一度押してください。",
+"ContactStrings.serverFailedDetail":"少し時間をおいて、もう一度お試しください。",
 "ContactStrings.doneTitle":"送信しました",
 "ContactStrings.doneDetail":"返信はメールでお送りします",
 "ContactStrings.doneDetailNoReply":"貴重なご意見ありがとうございます",

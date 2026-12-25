@@ -1561,6 +1561,7 @@
 "ContactStrings.openLimitDetail":"เมื่อเราตอบกลับแล้ว คุณจะส่งได้อีก",
 "ContactStrings.failedTitle":"ส่งไม่ได้",
 "ContactStrings.failedDetail":"ตรวจสอบการเชื่อมต่อ แล้วลองอีกครั้ง",
+"ContactStrings.serverFailedDetail":"ลองใหม่อีกครั้งในอีกสักครู่",
 "ContactStrings.doneTitle":"ส่งแล้ว",
 "ContactStrings.doneDetail":"เราจะตอบกลับทางอีเมล",
 "ContactStrings.doneDetailNoReply":"ขอบคุณที่แจ้งให้เราทราบ",

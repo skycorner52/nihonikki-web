@@ -1561,6 +1561,7 @@
 "ContactStrings.openLimitDetail":"我們回覆後，你就能再傳送",
 "ContactStrings.failedTitle":"無法傳送",
 "ContactStrings.failedDetail":"請檢查網路連線後再試一次。",
+"ContactStrings.serverFailedDetail":"請稍後再試一次。",
 "ContactStrings.doneTitle":"已傳送",
 "ContactStrings.doneDetail":"我們會以電子郵件回覆",
 "ContactStrings.doneDetailNoReply":"謝謝你告訴我們",
