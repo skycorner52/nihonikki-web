@@ -51,7 +51,7 @@
 | What | Details | Kept |
 |---|---|---|
 | Access logs | IP address, time, device and browser type | **Kept** up to 7 days |
-| App usage records | Screens opened, actions such as saving a diary, converting or finishing a lesson, numbers such as character counts and correct answers, characters read aloud, chat time, error names, app version and device type. **No diary, translation or chat text.** | **Kept** 13 months (records of AI calls: 90 days) |
+| App usage records | Screens opened, actions such as saving a diary, converting or finishing a lesson, numbers such as character counts and correct answers, characters read aloud, chat time, error names, app version and device type. **No diary, translation or chat text.** | **Kept** 90 days (daily totals that do not show who did what: 13 months) |
 | Error information | Error type name and code location, app version, device type and operating system version. Error messages are emptied before sending. The app removes diary, translation and chat text, name, email, account number, screenshots and records of recent actions before sending. Sent only from the phone app (not from the web version), and not sent if you turn off My account › Help & info › Send error reports. | **Kept** for the period of the error collection company (Sentry) (see 4 below) |
 | Usage statistics | How often the app was opened; actions and results on screens such as onboarding, login, saving a diary, converting into the language you are learning, words, AI chat and subscription; time ranges; app version, device type and operating system version. The statistics company may estimate your country and city from your connection address (IP). | **Kept** 1 year |
 
@@ -116,14 +116,14 @@ We do not give or sell your information to others. If an investigative authority
 | Diaries, word cards, study records, settings | **Kept** while you have an account | **Deleted** a deleted diary stays in the trash for 30 days and is then fully deleted, together with that diary's AI chats and chat summaries. |
 | AI chat records (what you said, AI replies, chat summaries) | **Kept** while you have an account | **Deleted** together with the diary the chat was about, or your account. A summary contains a few lines of what you said, as good phrases or phrases to fix. |
 | Sentence explanations | **Kept** while you have an account | **Deleted** together with that diary or sentence, or your account. Explanations you already received stay visible after a subscription ends. |
-| AI usage records and daily usage counts | **Kept** records of AI calls 90 days; some records that count daily use while you have an account | **Deleted** the 90-day records automatically; the rest together with your account. |
+| AI usage records and daily usage counts | **Kept** records of AI calls, translation and word requests, and of counts returned after a failure: 90 days; some records that count daily use while you have an account | **Deleted** automatically after 90 days; the rest together with your account. |
 | Inquiries, error reports, suggestions and partnership requests | **Kept** 1 year from the day we answer (or close) it; 2 years from sending if never answered | **Deleted** automatically, and together with your account. Inquiries received by email are deleted 1 year after we answer. |
 | "AI result looks wrong" reports | **Kept** 1 year from the report | **Deleted** automatically after 1 year, and right away if you delete that diary (including moving it to the trash), that chat or your account. |
 | Access logs | **Kept** up to 7 days | **Deleted** automatically |
-| App usage records | **Kept** 13 months (records of AI calls: 90 days) | **Deleted** automatically |
+| App usage records | **Kept** 90 days (daily totals that do not show who did what: 13 months) | **Deleted** automatically |
 | Usage statistics (PostHog) | **Kept** 1 year | **Deleted** automatically |
 | Subscription status | **Kept** while you have an account | **Deleted** together with your account. |
-| Payment and refund records | **Kept** for the period set by law | **Deleted** even after you delete your account they are kept so that no one can tell whose they are (with the account number removed). |
+| Payment and refund records | **Kept** 5 years (the period set by law) | **Deleted** automatically after 5 years. If you delete your account before then, they are kept so that no one can tell whose they are (with the account number removed). |
 | Server backups | **Kept** 7 days | **Deleted** copies of deleted data may remain in backups for up to 7 more days. |
 
 - **How we delete**: when a retention period ends or you delete your account, the data is deleted from the server so that it cannot be restored. Automatic deletion runs once a day, and backup copies disappear after 7 days. We keep no information on paper.
