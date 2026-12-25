@@ -7,7 +7,7 @@
 > - The app does not show table header rows, so each table cell starts with its own bold label. Do not put `[...]` notes inside table cells.
 > - Not legal advice. The owner's real name, home address and personal phone number are not written here. The business name does not exist yet: `[Seller name]` is a placeholder that is hidden in the app.
 
-{App name} is currently offered in Korea. This policy applies to all users; items required by Korean law are grouped in their own section at the end, `For users in Korea`.
+{App name} is currently offered in Korea. This policy applies to all users; items required by Korean law are grouped in their own section at the end, For users in Korea.
 
 ## At a glance
 | Question | Short answer |
@@ -15,9 +15,9 @@
 | What do you collect? | Your login email, the diaries, words and AI chats you write, and your settings and study records. We do not collect phone numbers, addresses or contacts, and we do not use your phone's location (GPS). |
 | Who can see my diary? | Other users cannot see it. We do not use it for advertising and we do not sell it. |
 | Does my diary leave the app? | When you convert a diary into the language you are learning, that text goes to an external AI (OpenAI, US), and word cards are then made automatically. AI chat, speech-to-text and sentence explanations send text only when you use them. When you listen with an AI voice, that word or one sentence goes to Google (US). Your name and email are not sent. |
-| What about usage statistics? | To improve the app we collect only which features were used. There is no diary content, and you can turn it off at `My account › Help & info › Send usage stats`. |
-| How do I delete my data? | Tap `My account › Delete account` and it is deleted right away. Copies in server backups disappear within 7 days. |
-| How long do you keep it? | While you have an account. Some records are deleted when the periods in `7. How long we keep it and when we delete it` end. |
+| What about usage statistics? | To improve the app we collect only which features were used. There is no diary content, and you can turn it off at My account › Help & info › Send usage stats. |
+| How do I delete my data? | Tap My account › Delete account and it is deleted right away. Copies in server backups disappear within 7 days. |
+| How long do you keep it? | While you have an account. Some records are deleted when the periods in 7. How long we keep it and when we delete it end. |
 
 ## 1. Information we collect
 **When you sign up or log in**
@@ -29,15 +29,15 @@
 **While you use the app**
 - **Diaries and study material**: the diary you write, the text converted into the language you are learning with its reading guide, word cards, and the date written
 - **AI chat records**: what you said (speech is turned into text and saved as text), the AI's replies, and chat summaries
-- **Sentence explanations**: the explanations you received by tapping `i` (corrected sentence, pronunciation guide, reasons, key points). The sentence you sent to get one is not saved separately with it.
+- **Sentence explanations**: the explanations you received by tapping i (corrected sentence, pronunciation guide, reasons, key points). The sentence you sent to get one is not saved separately with it.
 - **Settings**: the language you write in, the language you are learning, the screen language and your time zone
 - **Study records**: starred words, "I know it" / "Not sure" marks, when you last answered, and your next review date
 - **AI usage records**: which feature was called and when, model name, usage numbers (including character counts), time taken, and how many times you used it a day. They contain no text or sound. We use them to prevent abuse and fix errors.
-- **"AI result looks wrong" reports**: the AI text you reported (a translation, chat reply, word meaning and so on, up to 2,000 characters), the reason you chose, the note you wrote if you chose `Other` (up to 200 characters), which screen or word it was, and the app version and language. A copy of the original diary is saved only if you chose to include it (off by default).
+- **"AI result looks wrong" reports**: the AI text you reported (a translation, chat reply, word meaning and so on, up to 2,000 characters), the reason you chose, the note you wrote if you chose Other (up to 200 characters), which screen or word it was, and the app version and language. A copy of the original diary is saved only if you chose to include it (off by default).
 - **Consent records**: what you agreed to (terms, privacy policy, sending to the AI), which version, and when
 
 **Inquiries, error reports, suggestions and partnerships**
-- We receive them by email: the email address you send from, what you write, and the app version and device type that are filled into the email in advance.
+- We receive them through the app's My account › Report a problem / Suggest an idea screen: the text you send, its type, a reply email (if you enter one); for partnerships, the company or organization name, contact person, type of cooperation and website (if you enter them); for error reports, the screen where the problem happened and what you did, plus 8 technical items the app adds (app version, build number, operating system type, app language, phone language, time zone, plan, the screen you were on) and the language you write in and the language you are learning. We do not receive phone numbers, device model names or operating system versions. If you email us (nihonikki.app@gmail.com), we receive the email address you send from and what you write.
 - The operator reads what you send only to answer you and to fix errors, and does not send it elsewhere or use it for advertising.
 
 **When you start or restore a subscription**
@@ -71,14 +71,14 @@
 ## 3. Text sent to an external AI (OpenAI)
 | Item | Details |
 |---|---|
-| When | Converting a diary into the language you are learning, AI chat, turning speech into text, and sentence explanation (`i`) send text only when you tap them. Word cards are made without a separate tap: right after you convert a diary, and once when you open a converted diary that has no cards yet. If you do not use these features, nothing is sent. |
+| When | Converting a diary into the language you are learning, AI chat, turning speech into text, and sentence explanation (i) send text only when you tap them. Word cards are made without a separate tap: right after you convert a diary, and once when you open a converted diary that has no cards yet. If you do not use these features, nothing is sent. |
 | To whom | The external AI company OpenAI (US). Personal information leaves the country (to the US) over an encrypted connection. |
-| What | The diary text you converted and its translation, the diary sentences used to make word cards, what you said in AI chat (text and speech) and the earlier part of the chat, the diary text and its translation when you start a chat from a diary, and for a sentence explanation, the one diary sentence you tapped `i` on and its one translation (not the whole diary). **Your name, email and account number are not sent.** |
+| What | The diary text you converted and its translation, the diary sentences used to make word cards, what you said in AI chat (text and speech) and the earlier part of the chat, the diary text and its translation when you start a chat from a diary, and for a sentence explanation, the one diary sentence you tapped i on and its one translation (not the whole diary). **Your name, email and account number are not sent.** |
 | Why | Only to make translations, word cards, chat replies, transcriptions and sentence explanations (corrected sentence, reasons, key points). |
 | Kept on our server | Recorded speech is not saved on our server; only the text it became remains in the AI chat record. Diaries, translations, word cards, AI chat records and received sentence explanations are kept while you have an account and are deleted with the diary or your account (see 7 below). |
 | Kept by OpenAI | We ask OpenAI not to store the text. OpenAI says it may keep it for up to 30 days to prevent abuse and then delete it. OpenAI says it does not use API data to train its AI. OpenAI says it does not keep speech sent for transcription. |
-| Consent | When you agree to this privacy policy and the terms and sign up, you use these features knowing that text and speech go to OpenAI (US) and, when you listen with an AI voice, that a word or one sentence goes to Google (US). An `AI sending` record is kept separately among your consent records. Details for each company that receives information abroad are in the table in 4 below. |
-| Withdrawing | If you do not want anything sent, do not use that feature; only that feature becomes unavailable. You can still write and save diaries without converting them. To delete everything, including text already sent, use `My account › Delete account` or email us. |
+| Consent | When you agree to this privacy policy and the terms and sign up, you use these features knowing that text and speech go to OpenAI (US) and, when you listen with an AI voice, that a word or one sentence goes to Google (US). An AI sending record is kept separately among your consent records. Details for each company that receives information abroad are in the table in 4 below. |
+| Withdrawing | If you do not want anything sent, do not use that feature; only that feature becomes unavailable. You can still write and save diaries without converting them. To delete everything, including text already sent, use My account › Delete account or email us. |
 
 ## 4. Work we entrust to other companies and information sent abroad
 The companies below do some work for us. **Except Supabase, all of them have servers in the US, so personal information leaves the country (to the US).** Everything is sent over the internet through encrypted connections.
@@ -87,17 +87,17 @@ The companies below do some work for us. **Except Supabase, all of them have ser
 |---|---|---|---|---|---|---|
 | Supabase (company in the US, data in a Seoul data center) | **Work** storing accounts and diaries (server) | **Sent** the information in 1 above | **When** while you use the app | **Kept** until you delete your account (backups 7 days) | **Contact** privacy@supabase.com | **Refuse** delete your account · you cannot use the service |
 | OpenAI (US) | **Work** converting into the language you are learning, word cards, AI chat, speech-to-text, sentence explanations | **Sent** the text and speech in 3 above. No name, email or account number | **When** when you use those features (word cards automatically after converting) | **Kept** up to 30 days (speech for transcription is not kept) | **Contact** dsar@openai.com | **Refuse** do not use that feature · only that feature is unavailable |
-| Google Cloud (US) | **Work** (1) turning the AI friend's words into sound (paid subscription only) (2) reading diary sentences, words, example sentences and grammar text with an AI voice | **Sent** (1) one sentence in the learning language said by the AI friend (Japanese and Korean up to 60 characters, English up to 160) (2) one word or sentence in the learning language (up to 100 characters), plus one sentence in your own language if the option to read it too is on. If an email, address, phone number or long number appears, it is not sent and the phone's voice is used instead. Not what you said, your name, email or account number | **When** (1) when you listen in AI chat during a paid subscription (2) when you tap to listen, when `Auto-play voice` or `Play new sentences aloud` is on, or when a lesson screen reads aloud. Not sent when the sound is already built into the app | **Kept** Google says it does not log the text or audio | **Contact** googlekrsupport@google.com | **Refuse** do not listen with the AI voice and turn off auto-play · the phone's voice reads instead |
+| Google Cloud (US) | **Work** (1) turning the AI friend's words into sound (paid subscription only) (2) reading diary sentences, words, example sentences and grammar text with an AI voice | **Sent** (1) one sentence in the learning language said by the AI friend (Japanese and Korean up to 60 characters, English up to 160) (2) one word or sentence in the learning language (up to 100 characters), plus one sentence in your own language if the option to read it too is on. If an email, address, phone number or long number appears, it is not sent and the phone's voice is used instead. Not what you said, your name, email or account number | **When** (1) when you listen in AI chat during a paid subscription (2) when you tap to listen, when Auto-play voice or Play new sentences aloud is on, or when a lesson screen reads aloud. Not sent when the sound is already built into the app | **Kept** Google says it does not log the text or audio | **Contact** googlekrsupport@google.com | **Refuse** do not listen with the AI voice and turn off auto-play · the phone's voice reads instead |
 | RevenueCat (US) | **Work** processing subscription purchases and restores, and telling our server the subscription status | **Sent** account number, store purchase records (product, period, trial), and store receipt information to confirm purchases. No name, email, diary or chat | **When** when a subscription starts, is restored or renews, and when the app checks subscription status | **Kept** we ask them to delete it when you delete your account | **Contact** compliance@revenuecat.com | **Refuse** do not subscribe · paid features are unavailable |
 | Sentry (US) | **Work** collecting app errors | **Sent** the "Error information" above. No diary, name, email or account number | **When** automatically when an error happens in the app | **Kept** for the period set in Sentry's service terms | **Contact** compliance@sentry.io | **Refuse** there is currently no switch in the app · you can delete your account |
-| PostHog (US) | **Work** analyzing usage statistics | **Sent** the "Usage statistics" above. No diary, name, email or account number | **When** after you log in, unless you turned it off | **Kept** 1 year | **Contact** the contact listed at posthog.com/privacy | **Refuse** turn off `Send usage stats` · no disadvantage |
+| PostHog (US) | **Work** analyzing usage statistics | **Sent** the "Usage statistics" above. No diary, name, email or account number | **When** after you log in, unless you turned it off | **Kept** 1 year | **Contact** the contact listed at posthog.com/privacy | **Refuse** turn off Send usage stats · no disadvantage |
 | GitHub (US) | **Work** delivering the web version's files (web version only) | **Sent** access logs (IP address and so on). No diary | **When** when you open the web version | **Kept** for the period set in GitHub's privacy statement | **Contact** privacy@github.com | **Refuse** use the phone app · no disadvantage |
 
 - We require these companies, by contract or terms, to protect information at the same level this policy promises, and not to use it outside the work we give them.
 - **If you do not want information sent abroad**: OpenAI and Google receive nothing if you do not use those features (word cards follow automatically when you convert a diary). Usage statistics (PostHog) can be turned off in settings. Server storage (Supabase), error information (Sentry) and subscriptions (RevenueCat) are needed for the app to work, so if you do not want them, please delete your account.
 - **Speaking**: the microphone turns on only when you press the speak button in AI chat or in speaking practice in study and sentences, and only if you allowed microphone access. Recordings in study and sentence practice stay briefly on the phone and are not sent. In AI chat, recording lasts up to 30 seconds at a time and stops by itself after a short silence. The recording goes through our server to OpenAI to become text; the server does not save the sound or the text at this step and only returns the text to the app. If you send that text to continue the chat, what you said is saved as an AI chat record.
 - **AI voice**: our server does not save the text sent to Google or the sound received, and keeps only the character count and daily count.
-- **Turning off usage statistics**: you can turn them off at any time at `My account › Help & info › Send usage stats`. After that nothing is sent. Statistics already sent are not linked to your account, so they cannot be found and deleted separately.
+- **Turning off usage statistics**: you can turn them off at any time at My account › Help & info › Send usage stats. After that nothing is sent. Statistics already sent are not linked to your account, so they cannot be found and deleted separately.
 
 ## 5. Giving information to others
 We do not give or sell your information to others. If an investigative authority requests it through the procedure set by law, we may comply.
@@ -116,7 +116,7 @@ We do not give or sell your information to others. If an investigative authority
 | AI chat records (what you said, AI replies, chat summaries) | **Kept** while you have an account | **Deleted** together with the diary the chat was about, or your account. A summary contains a few lines of what you said, as good phrases or phrases to fix. |
 | Sentence explanations | **Kept** while you have an account | **Deleted** together with that diary or sentence, or your account. Explanations you already received stay visible after a subscription ends. |
 | AI usage records and daily usage counts | **Kept** records of AI calls 90 days; some records that count daily use while you have an account | **Deleted** the 90-day records automatically; the rest together with your account. |
-| Inquiry, error report, suggestion and partnership emails | **Kept** 1 year from the day we answer | **Deleted** after 1 year. Email us if you want them deleted sooner. |
+| Inquiries, error reports, suggestions and partnership requests | **Kept** 1 year from the day we answer (or close) it; 2 years from sending if never answered | **Deleted** automatically, and together with your account. Inquiries received by email are deleted 1 year after we answer. |
 | "AI result looks wrong" reports | **Kept** 1 year from the report | **Deleted** automatically after 1 year, and right away if you delete that diary (including moving it to the trash), that chat or your account. |
 | Access logs | **Kept** up to 7 days | **Deleted** automatically |
 | App usage records | **Kept** 13 months (records of AI calls: 90 days) | **Deleted** automatically |
@@ -126,7 +126,7 @@ We do not give or sell your information to others. If an investigative authority
 | Server backups | **Kept** 7 days | **Deleted** copies of deleted data may remain in backups for up to 7 more days. |
 
 - **How we delete**: when a retention period ends or you delete your account, the data is deleted from the server so that it cannot be restored. Automatic deletion runs once a day, and backup copies disappear after 7 days. We keep no information on paper.
-- **Deleting your account**: you can do it at `My account › Delete account`. Diaries, converted text, word cards, chat records, sentence explanations, consent records, study records and settings are deleted from the service right away and cannot be restored. Audio files saved on this phone stay on the phone, so delete the app or remove them from the phone. If you cannot use the app, you can also request deletion from your sign-up email to the contact address below.
+- **Deleting your account**: you can do it at My account › Delete account. Diaries, converted text, word cards, chat records, sentence explanations, consent records, study records and settings are deleted from the service right away and cannot be restored. Audio files saved on this phone stay on the phone, so delete the app or remove them from the phone. If you cannot use the app, you can also request deletion from your sign-up email to the contact address below.
 - When you delete your account, we also ask the subscription company RevenueCat to delete your subscription records. This can take time on RevenueCat's side; email us if you want to confirm it is done. If the request fails, we keep only the account number and the time of failure so we can try again.
 - Deleting your account does not cancel a store subscription. Cancel it separately in the App Store or Google Play.
 
@@ -139,18 +139,18 @@ At any time you can see, correct or delete your information, ask us to stop proc
 - {App name} never sees your password directly.
 
 ## 10. Advertising and tracking
-We do not track you for advertising. Usage statistics are used only inside this app, are not combined with information from other apps or sites, and are not used for advertising. We use a small storage space on your device to remember your login status and screen settings. On the web version you can delete or block site data in your browser settings (if you block it, you will not stay logged in). In the phone app, it is deleted when you delete the app. Usage statistics can be turned off at `My account › Help & info › Send usage stats`.
+We do not track you for advertising. Usage statistics are used only inside this app, are not combined with information from other apps or sites, and are not used for advertising. We use a small storage space on your device to remember your login status and screen settings. On the web version you can delete or block site data in your browser settings (if you block it, you will not stay logged in). In the phone app, it is deleted when you delete the app. Usage statistics can be turned off at My account › Help & info › Send usage stats.
 
 ## 11. Contact
 - Email: nihonikki.app@gmail.com
-- The person in charge of privacy and complaint bodies are listed in `For users in Korea` below.
+- The person in charge of privacy and complaint bodies are listed in For users in Korea below.
 
 ## 12. When this changes
 If this text changes, we tell you in the app 7 days before it takes effect, or 30 days before if the change is unfavorable to you.
 
 ## For users in Korea
 Items that Korean law, such as the Personal Information Protection Act, requires us to tell you separately.
-- **Sending information abroad**: the receiving companies and countries, the items sent, when and how they are sent, each company's purpose and retention period, contacts, and how to refuse and what happens if you refuse are given in the table in `4. Work we entrust to other companies and information sent abroad`. The work we give these companies is processing entrusted to them to provide the service you chose.
+- **Sending information abroad**: the receiving companies and countries, the items sent, when and how they are sent, each company's purpose and retention period, contacts, and how to refuse and what happens if you refuse are given in the table in 4. Work we entrust to other companies and information sent abroad. The work we give these companies is processing entrusted to them to provide the service you chose.
 - **Under 14**: only people aged 14 or older can sign up. The login screen tells you this, and if we learn that information of someone under 14 was collected, we delete it right away.
 - **Handling requests about your rights**: we handle the requests in 8 above within 10 days and tell you the result.
 - **Legal basis for keeping payment records**: payment and refund records are kept for the period set by the Act on the Consumer Protection in Electronic Commerce.

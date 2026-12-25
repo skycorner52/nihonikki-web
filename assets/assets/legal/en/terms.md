@@ -38,7 +38,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 
 ## 5. Use of outside companies (AI and voice)
 1. When you convert a diary, use AI chat, turn speech into text or get a sentence explanation, and when word cards are made after you convert a diary, {App name} sends the relevant text and the sound of what you said (recorded after you press the speak button) to the external AI company OpenAI (US) for processing. Word cards are made automatically after you convert a diary, without a separate tap.
-2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the diary sentences used to make word cards, the earlier part of the chat, the one diary sentence you pressed `i` on with its translation, and the diary text and its translation when you start a chat from a diary. Your name, email and account number are not sent.
+2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the diary sentences used to make word cards, the earlier part of the chat, the one diary sentence you pressed i on with its translation, and the diary text and its translation when you start a chat from a diary. Your name, email and account number are not sent.
 3. We ask OpenAI not to store the text. The recorded sound itself is not stored on our server. How long things are kept and how to delete them are in sections 3 and 7 of the Privacy Policy.
 4. When you agree to these terms and sign up, you use these features knowing about the sending above. If you do not want it, you can stop using those features or delete your account. Details for each company that receives information abroad are in section 4 of the Privacy Policy.
 5. When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound (the AI friend's voice only with a paid subscription; one sentence in your own language too, only if the option to read it too is on). What is sent and kept is in section 4 of the Privacy Policy.
@@ -56,7 +56,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
    - Copying learning materials (words, example sentences, grammar explanations, videos and so on) without permission to sell or spread them
 
 ## 8. {App name}'s materials
-The rights to materials made by {App name}, such as word lists, example sentences, grammar explanations, original videos and designs, belong to {App name}. Other people's materials belong to them, and their sources are listed under `Open source licenses` in the app. You may use them only for your own learning.
+The rights to materials made by {App name}, such as word lists, example sentences, grammar explanations, original videos and designs, belong to {App name}. Other people's materials belong to them, and their sources are listed under Open source licenses in the app. You may use them only for your own learning.
 
 ## 9. Fees and subscription
 1. Some features are free, and sentence explanation is available on both plans, with a smaller daily limit on free and a larger one on paid. If you want to use the diary and AI chat more, you can choose a paid subscription. Free and paid limits are shown in the app.
@@ -75,7 +75,7 @@ The rights to materials made by {App name}, such as word lists, example sentence
 3. If we have to end the service completely, we tell you 30 days in advance.
 
 ## 11. Deleting your account
-You can leave at any time at `My account › Delete account`. If you cannot use the app, send a request from the email you signed up with to nihonikki.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored. Copies in server backups disappear within 7 days, and payment records that must be kept by law remain so that no one can tell whose they are (Privacy Policy section 7).
+You can leave at any time at My account › Delete account. If you cannot use the app, send a request from the email you signed up with to nihonikki.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored. Copies in server backups disappear within 7 days, and payment records that must be kept by law remain so that no one can tell whose they are (Privacy Policy section 7).
 
 ## 12. Liability
 1. If {App name} causes you harm through intent or negligence, it is responsible as the law provides.
