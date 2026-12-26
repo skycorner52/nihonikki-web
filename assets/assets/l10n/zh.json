@@ -855,6 +855,7 @@
 "OnboardingStrings.readyLinesB2":"平假名和片假名了。",
 "OnboardingStrings.readyLinesB3":"要不要馬上",
 "OnboardingStrings.readyLinesB4":"開始寫日記呢？",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"你的日記已儲存",
 "OnboardingStrings.kanaNoLine1":"沒關係，",
 "OnboardingStrings.kanaNoLine2":"可以在 App 裡慢慢學習文字。",

@@ -890,6 +890,7 @@
 "OnboardingStrings.readyLinesB2":"hiragana and katakana.",
 "OnboardingStrings.readyLinesB3":"Want to jump right",
 "OnboardingStrings.readyLinesB4":"into writing a diary entry?",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"Your diary entry is saved",
 "OnboardingStrings.kanaNoLine1":"That's okay. You can learn",
 "OnboardingStrings.kanaNoLine2":"the letters slowly in the app.",

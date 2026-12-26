@@ -855,6 +855,7 @@
 "OnboardingStrings.readyLinesB2":"hiragana dan katakana.",
 "OnboardingStrings.readyLinesB3":"Mau langsung",
 "OnboardingStrings.readyLinesB4":"menulis diari?",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"Catatan diari kamu tersimpan",
 "OnboardingStrings.kanaNoLine1":"Tidak apa-apa. Kamu bisa mempelajari",
 "OnboardingStrings.kanaNoLine2":"hurufnya pelan-pelan di aplikasi.",

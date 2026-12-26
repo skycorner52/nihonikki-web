@@ -896,6 +896,7 @@
 "OnboardingStrings.readyLinesB2":"hiragana y katakana.",
 "OnboardingStrings.readyLinesB3":"¿Quieres pasar directamente",
 "OnboardingStrings.readyLinesB4":"a escribir una entrada del diario?",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"Tu entrada del diario está guardada",
 "OnboardingStrings.kanaNoLine1":"No pasa nada. Puedes aprender",
 "OnboardingStrings.kanaNoLine2":"las letras poco a poco en la app.",

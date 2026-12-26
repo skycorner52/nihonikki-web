@@ -855,6 +855,7 @@
 "OnboardingStrings.readyLinesB2":"hiragana và katakana rồi.",
 "OnboardingStrings.readyLinesB3":"Bạn có muốn bắt tay ngay",
 "OnboardingStrings.readyLinesB4":"vào viết nhật ký không?",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"Đã lưu bài nhật ký của bạn",
 "OnboardingStrings.kanaNoLine1":"Không sao đâu. Bạn có thể học",
 "OnboardingStrings.kanaNoLine2":"các chữ cái từ từ trong ứng dụng.",

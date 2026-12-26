@@ -855,6 +855,7 @@
 "OnboardingStrings.readyLinesB2":"ฮิรางานะและคาตาคานะได้แล้ว",
 "OnboardingStrings.readyLinesB3":"อยากลองเขียนไดอารี่",
 "OnboardingStrings.readyLinesB4":"ตอนนี้เลยไหม",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"บันทึกไดอารี่ของคุณแล้ว",
 "OnboardingStrings.kanaNoLine1":"ไม่เป็นไร คุณค่อยๆ",
 "OnboardingStrings.kanaNoLine2":"เรียนตัวอักษรในแอปได้",

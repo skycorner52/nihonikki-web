@@ -855,6 +855,7 @@
 "OnboardingStrings.readyLinesB2":"もう読めるんですね。",
 "OnboardingStrings.readyLinesB3":"それならすぐに日記を",
 "OnboardingStrings.readyLinesB4":"書いてみませんか？",
+"OnboardingStrings.kanaAnswerLine":"— {label}",
 "OnboardingStrings.sheetTitle":"日記を保存しました",
 "OnboardingStrings.kanaNoLine1":"大丈夫です。文字はアプリで",
 "OnboardingStrings.kanaNoLine2":"ゆっくり学べます。",
