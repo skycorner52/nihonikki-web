@@ -13,7 +13,7 @@
 - {App name} is an app that shows the diary you write in your own language converted into the language you are learning, and helps you learn words, grammar and characters.
 - The rights to the diary you write belong to you.
 - When you convert a diary, that text goes to an external AI (OpenAI, US), and word cards are then made automatically. AI chat, speech-to-text and sentence explanations send text when you use them.
-- When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound (the AI friend's voice only with a paid subscription).
+- When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound.
 - Text made by AI may be wrong or awkward. Always check it again for important writing.
 - Some features are free and there is also a paid subscription. You can cancel a subscription in the store and delete your account in the app at any time.
 
@@ -41,7 +41,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 2. What is sent: the diary text you pressed convert for and its translation, the text you typed and the sound of what you said in AI chat, the diary sentences used to make word cards, the earlier part of the chat, the one diary sentence you pressed i on with its translation, and the diary text and its translation when you start a chat from a diary. Your name, email and account number are not sent.
 3. We ask OpenAI not to store the text. The recorded sound itself is not stored on our server. How long things are kept and how to delete them are in sections 3 and 7 of the Privacy Policy.
 4. When you agree to these terms and sign up, you use these features knowing about the sending above. If you do not want it, you can stop using those features or delete your account. Details for each company that receives information abroad are in section 4 of the Privacy Policy.
-5. When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound (the AI friend's voice only with a paid subscription; one sentence in your own language too, only if the option to read it too is on). What is sent and kept is in section 4 of the Privacy Policy.
+5. When you listen with an AI voice, that word or one sentence goes to Google (US) and is turned into sound (one sentence in your own language too, only if the option to read it too is on). What is sent and kept is in section 4 of the Privacy Policy.
 
 ## 6. Text made by AI
 1. Converted text, corrections, sentence explanations, word cards and AI chat are made by AI, so they **may be wrong or awkward.** For important writing such as exams, work or official documents, check it separately before using it.
