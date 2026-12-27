@@ -154223,7 +154223,7 @@ $S:116}
 A.J0.prototype={
 A(a){var s=null,r=A.d(A.e("AccountStrings.appInfo",s)),q=t.p,p=A.aK(A.ik(A.a([new A.ve(A.d(A.e("AccountStrings.termsGroup",s)),s),new A.oN(A.a([new A.k1(B.Gw,A.d(A.e("AccountScreenStrings.termsRow",s)),s,s,!0,!1,new A.aUK(a),s),new A.k1(B.at7,A.d(A.e("AccountScreenStrings.privacyRow",s)),s,s,!0,!1,new A.aUL(a),s)],q),s),B.aT,new A.ve(A.d(A.e("AccountStrings.openSourceGroup",s)),s),new A.oN(A.a([new A.k1(B.de,A.d(A.e("AccountStrings.openSourceLicenses",s)),s,s,!0,!1,new A.aUM(a),s)],q),s)],q),s,s,s,B.akG,s,s,!1),1,s),o=A.a9("AccountStrings.version",A.v(["v","1.0.0"],t.N,t.K))
 o=A.a([A.N(o,B.c97,s,s,s,s,s,s,B.v.W(B.j,1.5),B.a7,s,s)],q)
-o.push(A.N("\uc6f9 539\ucc28 \xb7 77adea03 \xb7 \uae30\ucd08 \ubb38\uc7a5 \ucf2c \xb7 12-28 05:05",B.c6H,s,s,s,s,s,s,B.v.W(B.j,1.5),B.a7,s,s))
+o.push(A.N("\uc6f9 540\ucc28 \xb7 bcdb330b \xb7 \uae30\ucd08 \ubb38\uc7a5 \ucf2c \xb7 12-28 06:23",B.c6H,s,s,s,s,s,s,B.v.W(B.j,1.5),B.a7,s,s))
 return A.eR(s,B.fb,A.d4(!0,A.a6(A.a([new A.oi(r,s,s,!0,s),p,new A.O(B.dM,A.a6(o,B.l,s,B.f,B.y),s)],q),B.l,s,B.f,B.i),B.N,!0),s,s,s)}}
 A.aUN.prototype={
 $1(a){return B.a4g},
