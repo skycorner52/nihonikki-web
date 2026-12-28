@@ -49,7 +49,10 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 3. Role-plays such as a pharmacy or a hospital are only speaking practice. When you are actually sick, talk to a pharmacist or a doctor.
 
 ## 7. Limits on use
-1. To control server costs and prevent abuse, there are limits on how many times a day you can convert into the language you are learning, make words, use AI chat, turn speech into text, explain sentences and use the AI voice, on the length of a diary, and on the dates you can write a diary for (today and the past 3 days). The exact numbers are shown in the app.
+1. To control server costs and prevent abuse, there are limits on the following. The exact numbers are shown in the app.
+   - Times per day: converting into the language you are learning, making words, AI chat, turning speech into text, explaining sentences and the AI voice
+   - The length of a diary
+   - The dates you can write a diary for: today on the free plan, today and the past 3 days with a paid subscription
 2. If you do any of the following, we may limit your use or suspend your account after telling you.
    - Using the service in large volumes with automated programs
    - Damaging the service or servers, or trying to access other users' information
