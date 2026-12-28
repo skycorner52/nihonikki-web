@@ -37,7 +37,7 @@
 - **Consent records**: what you agreed to (terms, privacy policy, sending to the AI), which version, and when
 
 **Inquiries, error reports, suggestions and partnerships**
-- We receive them through the app's My account › Report a problem / Suggest an idea screen: the text you send, its type, a reply email (if you enter one); for partnerships, the company or organization name, contact person, type of cooperation and website (if you enter them); for error reports, the screen where the problem happened and what you did, plus 8 technical items the app adds (app version, build number, operating system type, app language, phone language, time zone, plan, the screen you were on) and the language you write in and the language you are learning. We do not receive phone numbers, device model names or operating system versions. If you email us (nihonikki.app@gmail.com), we receive the email address you send from and what you write.
+- We receive them through the app's My account › Report a problem / Suggest an idea screen: the text you send, its type, a reply email (if you enter one); for partnerships, the company or organization name, contact person, type of cooperation and website (if you enter them); for error reports, the screen where the problem happened and what you did, plus 8 technical items the app adds (app version, build number, operating system type, app language, phone language, time zone, plan, the screen you were on) and the language you write in and the language you are learning. We do not receive phone numbers, device model names or operating system versions. If you email us (codekiwi.app@gmail.com), we receive the email address you send from and what you write.
 - The operator reads what you send only to answer you and to fix errors, and does not send it elsewhere or use it for advertising.
 
 **When you start or restore a subscription**
@@ -143,7 +143,7 @@ At any time you can see, correct or delete your information, ask us to stop proc
 We do not track you for advertising. Usage statistics are used only inside this app, are not combined with information from other apps or sites, and are not used for advertising. We use a small storage space on your device to remember your login status and screen settings. On the web version you can delete or block site data in your browser settings (if you block it, you will not stay logged in). In the phone app, it is deleted when you delete the app. Usage statistics can be turned off at My account › Help & info › Send usage stats, and error reports at Send error reports.
 
 ## 11. Contact
-- Email: nihonikki.app@gmail.com
+- Email: codekiwi.app@gmail.com
 - The person in charge of privacy and complaint bodies are listed in For users in Korea below.
 
 ## 12. When this changes
@@ -155,7 +155,7 @@ Items that Korean law, such as the Personal Information Protection Act, requires
 - **Under 14**: only people aged 14 or older can sign up. The login screen tells you this, and if we learn that information of someone under 14 was collected, we delete it right away.
 - **Handling requests about your rights**: we handle the requests in 8 above within 10 days and tell you the result.
 - **Legal basis for keeping payment records**: payment and refund records are kept for the period set by the Act on the Consumer Protection in Electronic Commerce.
-- **Person in charge of privacy**: {App name} operations team [Seller name] · email nihonikki.app@gmail.com
+- **Person in charge of privacy**: {App name} operations team [Seller name] · email codekiwi.app@gmail.com
 - **Privacy complaints**: Personal Information Infringement Report Center 118 (privacy.kisa.or.kr), Personal Information Dispute Mediation Committee 1833-6972 (kopico.go.kr), Supreme Prosecutors' Office Cyber Investigation 1301, Korean National Police Agency Cyber Bureau 182
 
 Effective date: {Effective date}

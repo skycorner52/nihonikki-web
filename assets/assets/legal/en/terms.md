@@ -78,7 +78,7 @@ The rights to materials made by {App name}, such as word lists, example sentence
 3. If we have to end the service completely, we tell you 30 days in advance.
 
 ## 11. Deleting your account
-You can leave at any time at My account › Delete account. If you cannot use the app, send a request from the email you signed up with to nihonikki.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored. Copies in server backups disappear within 7 days, and payment records that must be kept by law remain so that no one can tell whose they are (Privacy Policy section 7).
+You can leave at any time at My account › Delete account. If you cannot use the app, send a request from the email you signed up with to codekiwi.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored. Copies in server backups disappear within 7 days, and payment records that must be kept by law remain so that no one can tell whose they are (Privacy Policy section 7).
 
 ## 12. Liability
 1. If {App name} causes you harm through intent or negligence, it is responsible as the law provides.
@@ -91,7 +91,7 @@ You can leave at any time at My account › Delete account. If you cannot use th
 If these terms change, we tell you in the app from 7 days before they take effect (30 days before if the change is unfavorable to you). If you do not agree to the changed terms, you can delete your account and stop using the service.
 
 ## 14. Contact and disputes
-- Contact: nihonikki.app@gmail.com (even if the app name changes, we use this address until a new one is set)
+- Contact: codekiwi.app@gmail.com (even if the app name changes, we use this address until a new one is set)
 - These terms follow the laws of the Republic of Korea. For a dispute, please contact us at the address above first. If a lawsuit is needed, it is handled by the court determined under Korea's Civil Procedure Act.
 
 Effective date: {Effective date}
