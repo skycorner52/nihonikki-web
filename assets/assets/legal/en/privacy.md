@@ -64,7 +64,6 @@
 - Listening uses the phone's built-in voice by default. The AI friend's words, diary sentences, and words and example sentences can be heard with an AI voice (Google). Diary sentence audio is saved only on this phone after it is received (up to 10 MB; the least recently heard is removed first; it stays on the phone regardless of logging out or deleting your account) (see 4 below).
 - The microphone is used only if you allow it. Sound recorded in speaking practice in word and sentence study is kept briefly on the phone so you can hear your own voice again. It is not sent to our server or any other company, and it is deleted when the question ends.
 - If you turn on the app lock, the app checks you with the phone's face or fingerprint recognition when it opens. The phone handles that information; the app and our server do not receive it.
-- Exporting a diary only hands it to your phone's share feature; you choose where it goes.
 - The daily diary reminder is scheduled only on the phone and does not go to the server. It is sent only if you allow notifications.
 - When you start a free trial, one notification about payment, the day before the trial ends, is also scheduled only on the phone. It is sent only if you allow notifications, and it is removed if you cancel during the trial. Even without notifications, a line on the app screen tells you the payment schedule on the last day of the trial.
 
