@@ -5,7 +5,7 @@
 > **Operations note (not shown in the app)**
 > - App copy = this file. When you change it, copy it with `cp` to `운영/법적문서/영어판_초안/개인정보_처리방침_영어_초안.md` (the test checks they are the same). Change the Korean original first, then this text.
 > - The app does not show table header rows, so each table cell starts with its own bold label. Do not put `[...]` notes inside table cells.
-> - Not legal advice. The owner's real name, home address and personal phone number are not written here. The business name does not exist yet: `[Seller name]` is a placeholder that is hidden in the app.
+> - Not legal advice. The owner's real name, home address and personal phone number are not written here. The business name is `Codekiwi Studio` (Korean: 코드키위스튜디오; filled in 12-29, owner: "put the business name in").
 
 {App name} is currently offered in Korea. This policy applies to all users; items required by Korean law are grouped in their own section at the end, For users in Korea.
 
@@ -61,7 +61,7 @@
 
 ## 2. What stays only on your phone
 - Text you have not saved yet and your screen settings stay only on your phone (on the web, in that browser).
-- Listening uses the phone's built-in voice by default. The AI friend's words, diary sentences, and words and example sentences can be heard with an AI voice (Google). Diary sentence audio is saved only on this phone after it is received (up to 10 MB; the least recently heard is removed first; it stays on the phone regardless of logging out or deleting your account) (see 4 below).
+- Listening uses the phone's built-in voice by default. The AI friend's words, diary sentences, and words and example sentences can be heard with an AI voice (Google). Diary sentence audio is saved only on this phone after it is received (up to 10 MB; the least recently heard is removed first; it is deleted together if you log out or delete your account) (see 4 below).
 - The microphone is used only if you allow it. Sound recorded in speaking practice in word and sentence study is kept briefly on the phone so you can hear your own voice again. It is not sent to our server or any other company, and it is deleted when the question ends.
 - If you turn on the app lock, the app checks you with the phone's face or fingerprint recognition when it opens. The phone handles that information; the app and our server do not receive it.
 - The daily diary reminder is scheduled only on the phone and does not go to the server. It is sent only if you allow notifications.
@@ -112,12 +112,12 @@ We do not give or sell your information to others. If an investigative authority
 ## 7. How long we keep it and when we delete it
 | What | How long | When it is deleted |
 |---|---|---|
-| Diaries, word cards, study records, settings | **Kept** while you have an account | **Deleted** a deleted diary stays in the trash for 30 days and is then fully deleted, together with that diary's AI chats and chat summaries. |
+| Diaries, word cards, study records, settings | **Kept** while you have an account | **Deleted** when you delete a diary it is no longer shown in the app and cannot be restored. It stays on the server for 30 days and is then fully deleted; at that time the diary's translations, word cards, sentence explanations, AI chats and chat summaries are deleted with it. |
 | AI chat records (what you said, AI replies, chat summaries) | **Kept** while you have an account | **Deleted** together with the diary the chat was about, or your account. A summary contains a few lines of what you said, as good phrases or phrases to fix. |
 | Sentence explanations | **Kept** while you have an account | **Deleted** together with that diary or sentence, or your account. Explanations you already received stay visible after a subscription ends. |
 | AI usage records and daily usage counts | **Kept** records of AI calls, translation and word requests, and of counts returned after a failure: 90 days; some records that count daily use while you have an account | **Deleted** automatically after 90 days; the rest together with your account. |
 | Inquiries, error reports, suggestions and partnership requests | **Kept** 1 year from the day we answer (or close) it; 2 years from sending if never answered | **Deleted** automatically, and together with your account. Inquiries received by email are deleted 1 year after we answer. |
-| "AI result looks wrong" reports | **Kept** 1 year from the report | **Deleted** automatically after 1 year, and right away if you delete that diary (including moving it to the trash), that chat or your account. |
+| "AI result looks wrong" reports | **Kept** 1 year from the report | **Deleted** automatically after 1 year, and right away if you delete that diary (including when you delete the diary), that chat or your account. |
 | Access logs | **Kept** up to 7 days | **Deleted** automatically |
 | App usage records | **Kept** 90 days (daily totals that do not show who did what: 13 months) | **Deleted** automatically |
 | Usage statistics (PostHog) | **Kept** 1 year | **Deleted** automatically |
@@ -126,7 +126,7 @@ We do not give or sell your information to others. If an investigative authority
 | Server backups | **Kept** 7 days | **Deleted** copies of deleted data may remain in backups for up to 7 more days. |
 
 - **How we delete**: when a retention period ends or you delete your account, the data is deleted from the server so that it cannot be restored. Automatic deletion runs once a day, and backup copies disappear after 7 days. We keep no information on paper.
-- **Deleting your account**: you can do it at My account › Delete account. Diaries, converted text, word cards, chat records, sentence explanations, consent records, study records and settings are deleted from the service right away and cannot be restored. Audio files saved on this phone stay on the phone, so delete the app or remove them from the phone. If you cannot use the app, you can also request deletion from your sign-up email to the contact address below.
+- **Deleting your account**: you can do it at My account › Delete account. Diaries, converted text, word cards, chat records, sentence explanations, consent records, study records and settings are deleted from the service right away and cannot be restored. Audio files saved on this phone and the settings kept on the phone are deleted with it. If you cannot use the app, you can also request deletion from your sign-up email to the contact address below.
 - When you delete your account, we also ask the subscription company RevenueCat to delete your subscription records. This can take time on RevenueCat's side; email us if you want to confirm it is done. If the request fails, we keep only the account number and the time of failure so we can try again.
 - Deleting your account does not cancel a store subscription. Cancel it separately in the App Store or Google Play.
 
@@ -154,7 +154,7 @@ Items that Korean law, such as the Personal Information Protection Act, requires
 - **Under 14**: only people aged 14 or older can sign up. The login screen tells you this, and if we learn that information of someone under 14 was collected, we delete it right away.
 - **Handling requests about your rights**: we handle the requests in 8 above within 10 days and tell you the result.
 - **Legal basis for keeping payment records**: payment and refund records are kept for the period set by the Act on the Consumer Protection in Electronic Commerce.
-- **Person in charge of privacy**: {App name} operations team [Seller name] · email codekiwi.app@gmail.com
+- **Person in charge of privacy**: {App name} operations team Codekiwi Studio · email codekiwi.app@gmail.com
 - **Privacy complaints**: Personal Information Infringement Report Center 118 (privacy.kisa.or.kr), Personal Information Dispute Mediation Committee 1833-6972 (kopico.go.kr), Supreme Prosecutors' Office Cyber Investigation 1301, Korean National Police Agency Cyber Bureau 182
 
 Effective date: {Effective date}

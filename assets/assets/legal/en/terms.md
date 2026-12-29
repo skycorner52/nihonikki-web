@@ -4,7 +4,7 @@
 
 > **Operations note (not shown in the app)**
 > - App copy = this file (`nihonikki_app/assets/legal/en/terms.md`). When you change it, copy it with `cp` to `운영/법적문서/영어판_초안/이용약관_영어_초안.md` (the test checks they are the same). Change the Korean original (`assets/legal/terms.md`) first.
-> - `{App name}` and `{Effective date}` are filled in by the app. Not legal advice. No real name, home address or personal phone number of the owner. The seller name is the placeholder `[Seller name]` (question 24 is still open).
+> - `{App name}` and `{Effective date}` are filled in by the app. Not legal advice. No real name, home address or personal phone number of the owner. The seller name is `Codekiwi Studio` (Korean: 코드키위스튜디오; filled in 12-29).
 > - Under Korea's Act on the Regulation of Terms and Conditions, we did not write that {App name} is not liable even for its own intent or gross negligence (it would have no effect).
 
 {App name} is currently offered in Korea.
@@ -18,7 +18,7 @@
 - Some features are free and there is also a paid subscription. You can cancel a subscription in the store and delete your account in the app at any time.
 
 ## 1. About these terms
-These terms set out the rights, duties and responsibilities of {App name} and users when you use the app and related services provided by the {App name} operations team ([Seller name], "{App name}"). They take effect when you agree at sign-up.
+These terms set out the rights, duties and responsibilities of {App name} and users when you use the app and related services provided by the {App name} operations team (Codekiwi Studio, "{App name}"). They take effect when you agree at sign-up.
 
 ## 2. What the service includes
 1. Saving the diary you write in your own language (you may mix in words of the language you are learning that you already know), having AI convert it into the language you are learning, and pointing out mistakes in the parts you wrote in that language
@@ -51,6 +51,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 ## 7. Limits on use
 1. To control server costs and prevent abuse, there are limits on the following. The exact numbers are shown in the app.
    - Times per day: converting into the language you are learning, making words, AI chat, turning speech into text, explaining sentences and the AI voice
+   - The number of words and sentences you can see at once, the number of times you can use listen-to-all and diary study, and the number of times you can edit a diary and convert it again
    - The length of a diary
    - The dates you can write a diary for: today on the free plan, today and the past 3 days with a paid subscription
 2. If you do any of the following, we may limit your use or suspend your account after telling you.
@@ -68,9 +69,10 @@ The rights to materials made by {App name}, such as word lists, example sentence
 4. Unless you cancel, a subscription renews automatically for the same period when it ends, and you are charged each time. There are monthly and yearly subscriptions.
 5. Payment is handled by the store through your App Store or Google Play account. {App name} does not receive payment information such as card numbers.
 6. You can cancel at any time in the store's subscription settings (Apple: Settings › Apple Account › Subscriptions; Google: Google Play › Payments & subscriptions). After you cancel, you can use it until the end of the period you already paid for, and it does not renew after that. Deleting the app or your account does not cancel it by itself, so if you are subscribed, cancel in the store first.
-7. Refunds follow the store's rules and procedures.
-8. After a subscription ends, your records stay until you delete your account; only the amount you can use goes back to the free limit.
-9. If prices or conditions change, we tell you in the app before the change.
+7. Refunds are requested from the store where you paid (Apple or Google). If you have a legal right to cancel the payment or get a refund, this agreement does not reduce that right. If the store cannot resolve it, tell us at the contact address and we will help.
+8. If a user under 19 pays without the consent of a parent (legal guardian), that user or the parent can cancel the payment.
+9. Your records are not deleted when a subscription ends. However, the number of words and sentences you can see and the amount you can use are reduced to the free limit. If you subscribe again, you can see everything.
+10. If prices or conditions change, we tell you in the app before the change.
 
 ## 10. Changes to the service and stopping it
 1. We may fix the service or change its features, and we tell you in advance about important changes.
