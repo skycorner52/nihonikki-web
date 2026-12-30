@@ -161,6 +161,7 @@ Effective date: {Effective date}
 
 ---
 ## Places to change when turned on (operations note, not shown in the app)
+- **Temporary (12-29)**: the English business name `Codekiwi Studio` is a romanization chosen by app development, not yet confirmed by the owner.
 1. Follow the Korean original's list (`assets/legal/privacy.md`, bottom). When a line there changes the Korean text, change the same place here.
 2. **12-25**: rewritten from the Korean version of 12-25 (format of the 12-05 draft, owner decisions 1 and 5).
 3. **Expert check**: everything in this file. Not legal advice.

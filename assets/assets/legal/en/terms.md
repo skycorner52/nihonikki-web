@@ -100,6 +100,7 @@ Effective date: {Effective date}
 
 ---
 ## Places to change when turned on (operations note, not shown in the app)
+- **Temporary (12-29)**: the English business name `Codekiwi Studio` is a romanization chosen by app development, not yet confirmed by the owner.
 1. Follow the Korean original's list (`assets/legal/terms.md`, "켜질 때 고칠 곳").
 2. **12-25**: updated from the Korean version of 12-25 (word cards automatic, diary chat, Google voice scope, no separate AI consent screen, offered in Korea).
 3. **Expert check**: the whole text, especially governing law and courts (section 14), liability (section 12) and consent to sending abroad (section 5) for users outside Korea. Not legal advice.
