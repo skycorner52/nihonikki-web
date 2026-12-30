@@ -1317,7 +1317,6 @@
 "ConversationStrings.endAskKeep":"続ける",
 "ConversationStrings.summaryTitleDiary":"会話が終わりました",
 "ConversationStrings.summaryTitleScenario":"ロールプレイが終わりました",
-"ConversationStrings.summarySub":"{topic} · やりとり{exchanges}回 · ヒント{hints}回",
 "ConversationStrings.tasksDoneTitle":"{done} / {total} 達成",
 "ConversationStrings.tasks":"やること",
 "ConversationStrings.nothingToSay":"今回の会話では直すところはありませんでした。",

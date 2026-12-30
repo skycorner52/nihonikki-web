@@ -1317,7 +1317,6 @@
 "ConversationStrings.endAskKeep":"계속할래요",
 "ConversationStrings.summaryTitleDiary":"대화를 마쳤어요",
 "ConversationStrings.summaryTitleScenario":"상황극을 마쳤어요",
-"ConversationStrings.summarySub":"{topic} · 주고받기 {exchanges}번 · 힌트 {hints}번",
 "ConversationStrings.tasksDoneTitle":"{done} / {total} 해냈어요",
 "ConversationStrings.tasks":"할 일",
 "ConversationStrings.nothingToSay":"이번 대화에서는 고칠 점이 없었어요.",

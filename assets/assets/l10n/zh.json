@@ -1317,7 +1317,6 @@
 "ConversationStrings.endAskKeep":"繼續",
 "ConversationStrings.summaryTitleDiary":"對話結束",
 "ConversationStrings.summaryTitleScenario":"角色扮演結束",
-"ConversationStrings.summarySub":"{topic} · 來回次數：{exchanges} · 提示：{hints}",
 "ConversationStrings.tasksDoneTitle":"已完成 {done} / {total}",
 "ConversationStrings.tasks":"任務",
 "ConversationStrings.nothingToSay":"這次對話沒有需要修正的地方。",

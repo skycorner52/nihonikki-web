@@ -1351,7 +1351,6 @@
 "ConversationStrings.endAskKeep":"Keep going",
 "ConversationStrings.summaryTitleDiary":"Chat finished",
 "ConversationStrings.summaryTitleScenario":"Role-play finished",
-"ConversationStrings.summarySub":"{topic} · Exchanges: {exchanges} · Hints: {hints}",
 "ConversationStrings.tasksDoneTitle":"{done} / {total} done",
 "ConversationStrings.tasks":"Tasks",
 "ConversationStrings.nothingToSay":"Nothing to fix in this chat.",

@@ -1317,7 +1317,6 @@
 "ConversationStrings.endAskKeep":"Tiếp tục",
 "ConversationStrings.summaryTitleDiary":"Đã kết thúc trò chuyện",
 "ConversationStrings.summaryTitleScenario":"Đã kết thúc nhập vai",
-"ConversationStrings.summarySub":"{topic} · Số lượt: {exchanges} · Gợi ý: {hints}",
 "ConversationStrings.tasksDoneTitle":"Xong {done} / {total}",
 "ConversationStrings.tasks":"Nhiệm vụ",
 "ConversationStrings.nothingToSay":"Cuộc trò chuyện này không có gì cần sửa.",

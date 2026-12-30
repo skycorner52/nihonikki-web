@@ -1317,7 +1317,6 @@
 "ConversationStrings.endAskKeep":"ไปต่อ",
 "ConversationStrings.summaryTitleDiary":"จบการแชทแล้ว",
 "ConversationStrings.summaryTitleScenario":"จบสถานการณ์จำลองแล้ว",
-"ConversationStrings.summarySub":"{topic} · โต้ตอบ {exchanges} ครั้ง · คำใบ้ {hints} ครั้ง",
 "ConversationStrings.tasksDoneTitle":"สำเร็จ {done} / {total}",
 "ConversationStrings.tasks":"ภารกิจ",
 "ConversationStrings.nothingToSay":"แชทนี้ไม่มีจุดที่ต้องแก้",

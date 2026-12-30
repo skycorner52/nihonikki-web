@@ -1366,7 +1366,6 @@
 "ConversationStrings.endAskKeep":"Continuar",
 "ConversationStrings.summaryTitleDiary":"Chat terminado",
 "ConversationStrings.summaryTitleScenario":"Juego de rol terminado",
-"ConversationStrings.summarySub":"{topic} · Intercambios: {exchanges} · Pistas: {hints}",
 "ConversationStrings.tasksDoneTitle":"{done} / {total} completadas",
 "ConversationStrings.tasks":"Tareas",
 "ConversationStrings.nothingToSay":"Nada que corregir en este chat.",

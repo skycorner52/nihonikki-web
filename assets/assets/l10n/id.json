@@ -1317,7 +1317,6 @@
 "ConversationStrings.endAskKeep":"Lanjutkan",
 "ConversationStrings.summaryTitleDiary":"Obrolan selesai",
 "ConversationStrings.summaryTitleScenario":"Bermain peran selesai",
-"ConversationStrings.summarySub":"{topic} · Pertukaran: {exchanges} · Petunjuk: {hints}",
 "ConversationStrings.tasksDoneTitle":"{done} / {total} selesai",
 "ConversationStrings.tasks":"Tugas",
 "ConversationStrings.nothingToSay":"Tidak ada yang perlu diperbaiki dalam obrolan ini.",
