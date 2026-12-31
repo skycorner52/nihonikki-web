@@ -1161,6 +1161,7 @@
 "DiaryStrings.exampleLevelDefault":"日記",
 "DiaryStrings.correctionSemantics":"我寫的是 {written}，修正為 {suggestion}。{reason}",
 "DiaryStrings.writeOneLine":"請至少寫一行。",
+"DiaryStrings.writeMore":"請再多寫一點。",
 "DiaryStrings.wordsSignedOut":"你已登出，請重新登入。",
 "DiaryStrings.wordsAlreadyMade":"這篇日記已經製作過單字了，同一篇不會重複製作。",
 "DiaryStrings.wordsLimitReached":"今天的單字製作次數已用完，請明天再試。",

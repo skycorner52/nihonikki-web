@@ -1161,6 +1161,7 @@
 "DiaryStrings.exampleLevelDefault":"ไดอารี่",
 "DiaryStrings.correctionSemantics":"ฉันเขียน {written} แก้เป็น {suggestion} {reason}",
 "DiaryStrings.writeOneLine":"เขียนอย่างน้อยหนึ่งบรรทัด",
+"DiaryStrings.writeMore":"เขียนเพิ่มอีกหน่อยนะ",
 "DiaryStrings.wordsSignedOut":"คุณหลุดออกจากระบบแล้ว โปรดเข้าสู่ระบบอีกครั้ง",
 "DiaryStrings.wordsAlreadyMade":"สร้างคำศัพท์จากไดอารี่นี้ไปแล้ว จะไม่สร้างซ้ำจากไดอารี่เดิม",
 "DiaryStrings.wordsLimitReached":"วันนี้สร้างคำศัพท์ครบจำนวนแล้ว ลองใหม่พรุ่งนี้",

@@ -1161,6 +1161,7 @@
 "DiaryStrings.exampleLevelDefault":"일기",
 "DiaryStrings.correctionSemantics":"내가 쓴 {written}, 고친 말 {suggestion}. {reason}",
 "DiaryStrings.writeOneLine":"한 줄은 써 주세요",
+"DiaryStrings.writeMore":"조금 더 적어 주세요",
 "DiaryStrings.wordsSignedOut":"로그인이 풀렸어요. 다시 로그인해 주세요.",
 "DiaryStrings.wordsAlreadyMade":"이 일기의 단어는 이미 한 번 만들었어요. 같은 일기로 다시 만들지 않아요.",
 "DiaryStrings.wordsLimitReached":"오늘 단어를 만들 수 있는 횟수를 다 썼어요. 내일 다시 열어 주세요.",

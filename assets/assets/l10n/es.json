@@ -1205,6 +1205,7 @@
 "DiaryStrings.exampleLevelDefault":"Diario",
 "DiaryStrings.correctionSemantics":"Escribí {written}, corregido a {suggestion}. {reason}",
 "DiaryStrings.writeOneLine":"Escribe al menos una línea.",
+"DiaryStrings.writeMore":"Escribe un poco más.",
 "DiaryStrings.wordsSignedOut":"Se cerró tu sesión. Inicia sesión de nuevo.",
 "DiaryStrings.wordsAlreadyMade":"Ya se crearon las palabras de esta entrada. No se vuelven a crear para la misma entrada.",
 "DiaryStrings.wordsLimitReached":"Ya no puedes crear más palabras hoy. Inténtalo de nuevo mañana.",

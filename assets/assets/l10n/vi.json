@@ -1161,6 +1161,7 @@
 "DiaryStrings.exampleLevelDefault":"Nhật ký",
 "DiaryStrings.correctionSemantics":"Tôi đã viết {written}, sửa thành {suggestion}. {reason}",
 "DiaryStrings.writeOneLine":"Hãy viết ít nhất một dòng.",
+"DiaryStrings.writeMore":"Hãy viết thêm một chút.",
 "DiaryStrings.wordsSignedOut":"Bạn đã bị đăng xuất. Vui lòng đăng nhập lại.",
 "DiaryStrings.wordsAlreadyMade":"Từ vựng cho nhật ký này đã được tạo. Sẽ không tạo lại cho cùng một bài.",
 "DiaryStrings.wordsLimitReached":"Hôm nay bạn đã dùng hết lượt tạo từ. Hãy thử lại vào ngày mai.",
