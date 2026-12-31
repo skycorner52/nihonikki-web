@@ -45,7 +45,7 @@ These terms set out the rights, duties and responsibilities of {App name} and us
 
 ## 6. Text made by AI
 1. Converted text, corrections, sentence explanations, word cards and AI chat are made by AI, so they **may be wrong or awkward.** For important writing such as exams, work or official documents, check it separately before using it.
-2. If you tell us about a mistake, we will try to fix it (the app's "AI result looks wrong" report).
+2. If you tell us about a mistake, we will try to fix it (the "Something's off" report in the ⋯ menu next to AI text).
 3. Role-plays such as a pharmacy or a hospital are only speaking practice. When you are actually sick, talk to a pharmacist or a doctor.
 
 ## 7. Limits on use

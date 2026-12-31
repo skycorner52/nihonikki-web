@@ -15,7 +15,7 @@
 | What do you collect? | Your login email, the diaries, words and AI chats you write, and your settings and study records. We do not collect phone numbers, addresses or contacts, and we do not use your phone's location (GPS). |
 | Who can see my diary? | Other users cannot see it. We do not use it for advertising and we do not sell it. |
 | Does my diary leave the app? | When you convert a diary into the language you are learning, that text goes to an external AI (OpenAI, US), and word cards are then made automatically. AI chat, speech-to-text and sentence explanations send text only when you use them. When you listen with an AI voice, that word or one sentence goes to Google (US). Your name and email are not sent. |
-| What about usage statistics? | To improve the app we collect only which features were used. There is no diary content, and you can turn it off at My account › Help & info › Send usage stats. |
+| What about usage statistics? | To improve the app we collect only which features were used. There is no diary content, and you can turn it off at My account › Help & info › About the app › Send usage stats. |
 | How do I delete my data? | Tap My account › Delete account and it is deleted right away. Copies in server backups disappear within 7 days. |
 | How long do you keep it? | While you have an account. Some records are deleted when the periods in 7. How long we keep it and when we delete it end. |
 
@@ -33,7 +33,7 @@
 - **Settings**: the language you write in, the language you are learning, the screen language and your time zone
 - **Study records**: starred words, "I know it" / "Not sure" marks, when you last answered, and your next review date
 - **AI usage records**: which feature was called and when, model name, usage numbers (including character counts), time taken, and how many times you used it a day. They contain no text or sound. We use them to prevent abuse and fix errors.
-- **"AI result looks wrong" reports**: the AI text you reported (a translation, chat reply, word meaning and so on, up to 2,000 characters), the reason you chose, the note you wrote if you chose Other (up to 200 characters), which screen or word it was, and the app version and language. A copy of the original diary is saved only if you chose to include it (off by default).
+- **"Something's off" reports (⋯ menu next to AI text)**: the AI text you reported (a translation, chat reply, word meaning and so on, up to 2,000 characters), the reason you chose, the note you wrote if you chose Other (up to 200 characters), which screen or word it was, and the app version and language. A copy of the original diary is saved only if you chose to include it (off by default).
 - **Consent records**: what you agreed to (terms, privacy policy, sending to the AI), which version, and when
 
 **Inquiries, error reports, suggestions and partnerships**
@@ -52,7 +52,7 @@
 |---|---|---|
 | Access logs | IP address, time, device and browser type | **Kept** up to 7 days |
 | App usage records | Screens opened, actions such as saving a diary, converting or finishing a lesson, numbers such as character counts and correct answers, characters read aloud, chat time, error names, app version and device type. **No diary, translation or chat text.** | **Kept** 90 days (daily totals that do not show who did what: 13 months) |
-| Error information | Error type name and code location, app version, device type and operating system version. Error messages are emptied before sending. The app removes diary, translation and chat text, name, email, account number, screenshots and records of recent actions before sending. Sent only from the phone app (not from the web version), and not sent if you turn off My account › Help & info › Send error reports. | **Kept** for the period of the error collection company (Sentry) (see 4 below) |
+| Error information | Error type name and code location, app version, device type and operating system version. Error messages are emptied before sending. The app removes diary, translation and chat text, name, email, account number, screenshots and records of recent actions before sending. Sent only from the phone app (not from the web version), and not sent if you turn off My account › Help & info › About the app › Send error reports. However, when the app suddenly closes, the phone-side component records and sends that crash separately, so it may still be sent when this switch is off and may not go through the clearing described above. | **Kept** for the period of the error collection company (Sentry) (see 4 below) |
 | Usage statistics | How often the app was opened; actions and results on screens such as onboarding, login, saving a diary, converting into the language you are learning, words, AI chat and subscription; time ranges; app version, device type and operating system version. The statistics company may estimate your country and city from your connection address (IP). | **Kept** 1 year |
 
 - Usage statistics are collected only after you log in, with a random number made on the device. The number changes when you log out or delete your account, and it is not linked to your account, name or email.
@@ -94,10 +94,11 @@ The companies below do some work for us. **Except Supabase, all of them have ser
 
 - We require these companies, by contract or terms, to protect information at the same level this policy promises, and not to use it outside the work we give them.
 - **If you do not want information sent abroad**: OpenAI and Google receive nothing if you do not use those features (word cards follow automatically when you convert a diary). Usage statistics (PostHog) and error information (Sentry) can each be turned off in settings. Server storage (Supabase) and subscriptions (RevenueCat) are needed for the app to work, so if you do not want them, please delete your account.
+- **Fonts on the web version**: To draw characters that are missing on the screen, the web version may download font files from Google's font servers (United States). Your connection record (IP address and so on) may then stay with Google. Your diary text is not sent. This does not apply to the phone app.
 - **Speaking**: the microphone turns on only when you press the speak button in AI chat or in speaking practice in study and sentences, and only if you allowed microphone access. Recordings in study and sentence practice stay briefly on the phone and are not sent. In AI chat, recording lasts up to 30 seconds at a time and stops by itself after a short silence. The recording goes through our server to OpenAI to become text; the server does not save the sound or the text at this step and only returns the text to the app. If you send that text to continue the chat, what you said is saved as an AI chat record.
 - **AI voice**: our server does not save the text sent to Google or the sound received, and keeps only the character count and daily count.
-- **Turning off usage statistics**: you can turn them off at any time at My account › Help & info › Send usage stats. After that nothing is sent. Statistics already sent are not linked to your account, so they cannot be found and deleted separately.
-- **Turning off error reports**: you can turn them off at any time at My account › Help & info › Send error reports. From that moment no error information is sent. This choice also applies before you log in.
+- **Turning off usage statistics**: you can turn them off at any time at My account › Help & info › About the app › Send usage stats. After that nothing is sent. Statistics already sent are not linked to your account, so they cannot be found and deleted separately.
+- **Turning off error reports**: you can turn them off at any time at My account › Help & info › About the app › Send error reports. From that moment the app sends no error information. This choice also applies before you log in. However, when the app suddenly closes, the phone-side component records and sends that crash separately, so that record (error type, code location, app version, device type and operating system version) may still be sent when this switch is off.
 
 ## 5. Giving information to others
 We do not give or sell your information to others. If an investigative authority requests it through the procedure set by law, we may comply.
@@ -113,11 +114,11 @@ We do not give or sell your information to others. If an investigative authority
 | What | How long | When it is deleted |
 |---|---|---|
 | Diaries, word cards, study records, settings | **Kept** while you have an account | **Deleted** when you delete a diary it is no longer shown in the app and cannot be restored. It stays on the server for 30 days and is then fully deleted; at that time the diary's translations, word cards, sentence explanations, AI chats and chat summaries are deleted with it. |
-| AI chat records (what you said, AI replies, chat summaries) | **Kept** while you have an account | **Deleted** together with the diary the chat was about, or your account. A summary contains a few lines of what you said, as good phrases or phrases to fix. |
+| AI chat records (what you said, AI replies, chat summaries) | **Kept** while you have an account | **Deleted** A chat that started from a diary is deleted together with that diary or your account. Role-play chats cannot be deleted separately in the app; email us to ask for deletion, or delete your account. A summary contains a few lines of what you said, as good phrases or phrases to fix. |
 | Sentence explanations | **Kept** while you have an account | **Deleted** together with that diary or sentence, or your account. Explanations you already received stay visible after a subscription ends. |
 | AI usage records and daily usage counts | **Kept** records of AI calls, translation and word requests, and of counts returned after a failure: 90 days; some records that count daily use while you have an account | **Deleted** automatically after 90 days; the rest together with your account. |
 | Inquiries, error reports, suggestions and partnership requests | **Kept** 1 year from the day we answer (or close) it; 2 years from sending if never answered | **Deleted** automatically, and together with your account. Inquiries received by email are deleted 1 year after we answer. |
-| "AI result looks wrong" reports | **Kept** 1 year from the report | **Deleted** automatically after 1 year, and right away if you delete that diary (including when you delete the diary), that chat or your account. |
+| "Something's off" reports | **Kept** 1 year from the report | **Deleted** automatically after 1 year, and right away if you delete that diary (including when you delete the diary), that chat or your account. |
 | Access logs | **Kept** up to 7 days | **Deleted** automatically |
 | App usage records | **Kept** 90 days (daily totals that do not show who did what: 13 months) | **Deleted** automatically |
 | Usage statistics (PostHog) | **Kept** 1 year | **Deleted** automatically |
@@ -127,7 +128,7 @@ We do not give or sell your information to others. If an investigative authority
 
 - **How we delete**: when a retention period ends or you delete your account, the data is deleted from the server so that it cannot be restored. Automatic deletion runs once a day, and backup copies disappear after 7 days. We keep no information on paper.
 - **Deleting your account**: you can do it at My account › Delete account. Diaries, converted text, word cards, chat records, sentence explanations, consent records, study records and settings are deleted from the service right away and cannot be restored. Audio files saved on this phone and the settings kept on the phone are deleted with it. If you cannot use the app, you can also request deletion from your sign-up email to the contact address below.
-- When you delete your account, we also ask the subscription company RevenueCat to delete your subscription records. This can take time on RevenueCat's side; email us if you want to confirm it is done. If the request fails, we keep only the account number and the time of failure so we can try again.
+- When you delete your account, we also ask the subscription company RevenueCat to delete your subscription records. This can take time on RevenueCat's side; email us if you want to confirm it is done. So that we do not forget this, we write the account number down just before the account is deleted and erase it as soon as the request is done. If the request fails, we keep the account number, the reason for the failure and the time so we can ask again, and erase them once it is handled.
 - Deleting your account does not cancel a store subscription. Cancel it separately in the App Store or Google Play.
 
 ## 8. Your rights
@@ -139,7 +140,7 @@ At any time you can see, correct or delete your information, ask us to stop proc
 - {App name} never sees your password directly.
 
 ## 10. Advertising and tracking
-We do not track you for advertising. Usage statistics are used only inside this app, are not combined with information from other apps or sites, and are not used for advertising. We use a small storage space on your device to remember your login status and screen settings. On the web version you can delete or block site data in your browser settings (if you block it, you will not stay logged in). In the phone app, it is deleted when you delete the app. Usage statistics can be turned off at My account › Help & info › Send usage stats, and error reports at Send error reports.
+We do not track you for advertising. Usage statistics are used only inside this app, are not combined with information from other apps or sites, and are not used for advertising. We use a small storage space on your device to remember your login status and screen settings. On the web version you can delete or block site data in your browser settings (if you block it, you will not stay logged in). In the phone app, it is deleted when you delete the app. Usage statistics can be turned off at My account › Help & info › About the app › Send usage stats, and error reports at Send error reports.
 
 ## 11. Contact
 - Email: codekiwi.app@gmail.com
