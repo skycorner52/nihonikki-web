@@ -69,15 +69,22 @@ The rights to materials made by {App name}, such as word lists, example sentence
 4. Unless you cancel, a subscription renews automatically for the same period when it ends, and you are charged each time. There are monthly and yearly subscriptions.
 5. Payment is handled by the store through your App Store or Google Play account. {App name} does not receive payment information such as card numbers.
 6. You can cancel at any time in the store's subscription settings (Apple: Settings › Apple Account › Subscriptions; Google: Google Play › Payments & subscriptions). After you cancel, you can use it until the end of the period you already paid for, and it does not renew after that. Deleting the app or your account does not cancel it by itself, so if you are subscribed, cancel in the store first.
-7. Refunds are requested from the store where you paid (Apple or Google). If you have a legal right to cancel the payment or get a refund, this agreement does not reduce that right. If the store cannot resolve it, tell us at the contact address and we will help.
-8. If a user under 19 pays without the consent of a parent (legal guardian), that user or the parent can cancel the payment.
-9. Your records are not deleted when a subscription ends. However, the number of words and sentences you can see and the amount you can use are reduced to the free limit. If you subscribe again, you can see everything.
-10. If prices or conditions change, we tell you in the app before the change.
+7. A subscription that has not been used can be cancelled within 7 days of payment.
+8. If you paid through Apple, please request the refund directly from Apple (App Store). {App name} has no authority to refund Apple payments.
+9. If you paid through Google and want a refund, please write to codekiwi.app@gmail.com.
+10. We deduct the usage charge from the amount you paid, then deduct a cancellation fee of 10% of the remaining amount, and refund the rest. Any amount already refunded is excluded.
+11. The usage charge is the number of days from the payment date to the date of your refund request multiplied by the daily price (the monthly subscription price at the time of payment divided by 30). If the usage charge is equal to or more than the amount you paid, there is no refund, and we do not charge you anything more.
+12. No cancellation fee is deducted if you request the refund within 7 days of payment.
+13. If abuse is confirmed, such as repeatedly paying and getting refunds, we may restrict your use.
+14. Where the law guarantees a refund, the law applies.
+15. If a user under 19 pays without the consent of a parent (legal guardian), that user or the parent can cancel the payment.
+16. Your records are not deleted when a subscription ends. However, the number of words and sentences you can see and the amount you can use are reduced to the free limit. If you subscribe again, you can see everything.
+17. If prices or conditions change, we tell you in the app before the change.
 
 ## 10. Changes to the service and stopping it
 1. We may fix the service or change its features, and we tell you in advance about important changes.
 2. The service may stop for a while because of server maintenance, network failures or natural disasters.
-3. If we have to end the service completely, we tell you 30 days in advance.
+3. When we end the service, we tell you in the app 3 months in advance and stop selling new subscriptions and automatic renewals.
 
 ## 11. Deleting your account
 You can leave at any time at My account › Delete account. If you cannot use the app, send a request from the email you signed up with to codekiwi.app@gmail.com. When you leave, your diaries, word cards, chat records and study records are deleted immediately and cannot be restored. Copies in server backups disappear within 7 days, and payment records that must be kept by law remain so that no one can tell whose they are (Privacy Policy section 7).
